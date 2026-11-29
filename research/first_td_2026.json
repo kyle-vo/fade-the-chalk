@@ -1840,5 +1840,71 @@
 "type": "Sack Opp Fumble Recovery",
 "q": 1,
 "clock": "6:03"
+},
+"401873088": {
+"week": "2026_wk12",
+"game": "NYG @ IND",
+"time": "2026-11-29T18:00Z",
+"text": "Jonathan Taylor 30 Yd Rush (Spencer Shrader Kick)",
+"scorer": "Jonathan Taylor",
+"team": "IND",
+"type": "Rushing Touchdown",
+"q": 1,
+"clock": "11:59"
+},
+"401873085": {
+"week": "2026_wk12",
+"game": "BAL @ HOU",
+"time": "2026-11-29T18:00Z",
+"text": "Justice Hill 3 Yd Rush (Riley Patterson Kick)",
+"scorer": "Justice Hill",
+"team": "BAL",
+"type": "Rushing Touchdown",
+"q": 1,
+"clock": "6:58"
+},
+"401873087": {
+"week": "2026_wk12",
+"game": "NO @ CIN",
+"time": "2026-11-29T18:00Z",
+"text": "Joe Burrow 5 Yd Rush (Evan McPherson PAT Failed)",
+"scorer": "Joe Burrow",
+"team": "CIN",
+"type": "Rushing Touchdown",
+"q": 1,
+"clock": "9:04"
+},
+"401873084": {
+"week": "2026_wk12",
+"game": "ATL @ MIN",
+"time": "2026-11-29T18:00Z",
+"text": "Myles Price 99 Yd Kickoff Return (Will Reichard Kick)",
+"scorer": "Myles Price",
+"team": "MIN",
+"type": "Kickoff Return Touchdown",
+"q": 1,
+"clock": "14:48"
+},
+"401873090": {
+"week": "2026_wk12",
+"game": "TEN @ JAX",
+"time": "2026-11-29T18:00Z",
+"text": "Cam Ward 9 Yd Rush (Joey Slye Kick)",
+"scorer": "Cam Ward",
+"team": "TEN",
+"type": "Rushing Touchdown",
+"q": 1,
+"clock": "8:23"
+},
+"401873089": {
+"week": "2026_wk12",
+"game": "NYJ @ MIA",
+"time": "2026-11-29T18:00Z",
+"text": "Adonai Mitchell 54 Yd pass from Geno Smith (Jason Sanders Kick)",
+"scorer": "Adonai Mitchell",
+"team": "NYJ",
+"type": "Passing Touchdown",
+"q": 2,
+"clock": "6:18"
 }
 }
