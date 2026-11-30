@@ -1,48 +1,4 @@
-﻿nba.html: 39 days, showing 2026-11-29: 10 games
-ev.html: 266 prices now, 4 at +2%+, 9281 tracked (8673 graded)
-book.html: 10 NFL weeks, 137 games
-firsttd.html: weeks 2026_wk1, 2026_wk2, 2026_wk3, 2026_wk4, 2026_wk5, 2026_wk6, 2026_wk7, 2026_wk8, 2026_wk9, 2026_wk10, 2026_wk11, 2026_wk12; studied 3565 first-TD and 2226 2+ markets, 166 games for team-first
-  NFL SEA@SF: $887,274 on SF / $1,289,183 on SEA (40,311 trades)  (partial, game not started)
-  NFL LV@CLE: $61,091 on CLE / $94,373 on LV (7,240 trades)  (partial, game not started)
-  NFL CAR@TB: $17,836 on TB / $32,954 on CAR (3,416 trades)  (partial, game not started)
-taker tape attached to 434 locked games
-  NFL SEA@SF: $36,383 on SF / $35,035 on SEA (460 trades, $147,681 traded)  (partial, game not started)
-  NFL LV@CLE: $45,510 on CLE / $14,792 on LV (161 trades, $112,932 traded)  (partial, game not started)
-  NFL CAR@TB: $582 on TB / $558 on CAR (71 trades, $2,328 traded)  (partial, game not started)
-polymarket tape attached to 15 games
-  nba 2026-11-30: 7 games (0 final, 0 with a Kalshi spread)
-  nflprops 2026_wk12: 11/11 upcoming games priced, 5512 markets saved
-  nbaprops 2026-11-29: 0 games pulled now, 0 saved (0 tipping within 3h)
-  ev: 266 prices vs Pinnacle, 2 at +2% EV or better, 1 newly logged (9282 tracked)
-archive.html: 12 NFL weeks, 49 MLB days
-ml.html: 40 MLB days, 12 NFL weeks, 419 graded games
-lines.html: 28 MLB days, 10 NFL weeks, 234 games
-done 23:08
-=== 2026-11-29 02:05 ===
-  saved nfl_depth.json
-  depth charts: 32 teams
-  saved nfl_team_stats_prev.json
-done
-  NFL James Cook III         BUF  RB p=0.549 fair -122 heat 71 share 0.315
-  NFL Javonte Williams       DAL  RB p=0.539 fair -117 heat 68 share 0.306
-  NFL Chase Brown            CIN  RB p=0.530 fair -113 heat 67 share 0.23
-  NFL Christian McCaffrey    SF   RB p=0.515 fair -106 heat 73 share 0.315
-  NFL touchdown props: skipped, 0 credits (already pulled for the Saturday morning window (Sat 08:05))
-  baseball_mlb/batter_home_runs: 0 players priced, 0 on Fliff, 0 Underdog-only (credits used this month: 0)
-key #1 used this run
-snapshot 3 saved for 2026-11-29
-  Kalshi NFL 2026-11-29: 228 players, $1,666,758 traded
-  Kalshi NFL 2026-11-30: 21 players, $6,212 traded
-  Kalshi NFL 2026-12-03: 2 players, $161 traded
-  ML 2026_wk6: 14/14 graded
-  ML 2026_wk7: 14/14 graded
-  ML 2026_wk8: 14/14 graded
-  ML 2026_wk9: 15/15 graded
-NFL 2026_wk12: kept 88 frozen, refreshed 198, late 0
-NFL stats 2026_wk6: 14/14 games (0 new)
-NFL stats 2026_wk7: 14/14 games (0 new)
-NFL stats 2026_wk8: 14/14 games (0 new)
-NFL stats 2026_wk9: 15/15 games (0 new)
+﻿NFL stats 2026_wk9: 15/15 games (0 new)
 nba.html: 40 days, showing 2026-11-29: 10 games
 ev.html: 268 prices now, 3 at +2%+, 9284 tracked (8673 graded)
 book.html: 10 NFL weeks, 137 games
@@ -240,4 +196,48 @@ polymarket tape attached to 13 games
   ev: 6335 prices vs Pinnacle, 136 at +2% EV or better, 115 newly logged (9729 tracked)
 archive.html: 12 NFL weeks, 49 MLB days
 ml.html: 40 MLB days, 12 NFL weeks, 425 graded games
+lines.html: 28 MLB days, 10 NFL weeks, 234 games
+done 14:07
+=== 2026-11-29 17:05 ===
+  saved nfl_depth.json
+  depth charts: 32 teams
+  saved nfl_team_stats_prev.json
+done
+  NFL Bucky Irving           TB   RB p=0.575 fair -135 heat 44 share 0.32
+  NFL Christian McCaffrey    SF   RB p=0.549 fair -122 heat 78 share 0.315
+  NFL James Cook III         BUF  RB p=0.549 fair -122 heat 71 share 0.315
+  NFL Javonte Williams       DAL  RB p=0.539 fair -117 heat 68 share 0.306
+  baseball_mlb/batter_home_runs: 0 players priced, 0 on Fliff, 0 Underdog-only (credits used this month: 0)
+  americanfootball_nfl/player_anytime_td: 64 players priced, 51 on Fliff, 0 Underdog-only (credits used this month: 221 used / 279 left on key #6)
+key #6 used this run
+snapshot 25 saved for 2026-11-29
+  Kalshi NFL 2026-11-29: 23 players, $2,818,995 traded
+  Kalshi NFL 2026-11-30: 21 players, $32,057 traded
+  Kalshi NFL 2026-12-03: 2 players, $256 traded
+  ML 2026_wk6: 14/14 graded
+  ML 2026_wk7: 14/14 graded
+  ML 2026_wk8: 14/14 graded
+  ML 2026_wk9: 15/15 graded
+NFL 2026_wk12: kept 247 frozen, refreshed 35, late 0
+NFL stats 2026_wk6: 14/14 games (0 new)
+NFL stats 2026_wk7: 14/14 games (0 new)
+NFL stats 2026_wk8: 14/14 games (0 new)
+NFL stats 2026_wk9: 15/15 games (0 new)
+nba.html: 40 days, showing 2026-11-29: 10 games
+ev.html: 3161 prices now, 27 at +2%+, 9785 tracked (8960 graded)
+book.html: 10 NFL weeks, 137 games
+firsttd.html: weeks 2026_wk1, 2026_wk2, 2026_wk3, 2026_wk4, 2026_wk5, 2026_wk6, 2026_wk7, 2026_wk8, 2026_wk9, 2026_wk10, 2026_wk11, 2026_wk12; studied 3565 first-TD and 2226 2+ markets, 175 games for team-first
+  NFL LV@CLE: $1,193,898 on CLE / $1,746,651 on LV (58,281 trades)  (partial, game not started)
+  NFL CAR@TB: $197,198 on TB / $70,969 on CAR (7,369 trades)  (partial, game not started)
+taker tape attached to 434 locked games
+  polymarket v2: keys ['data', 'pagination'] trade keys ['proxy_wallet', 'side', 'token_id', 'condition_id', 'size', 'price', 'timestamp', 'title', 'slug', 'icon'] pagination {'limit': 500, 'offset': 0, 'has_more': False, 'next_cursor': None}
+  NFL LV@CLE: $244,484 on CLE / $153,241 on LV (455 trades, $352,140 traded)  (partial, game not started)
+  NFL CAR@TB: $1,555 on TB / $1,254 on CAR (94 trades, $5,652 traded)  (partial, game not started)
+polymarket tape attached to 13 games
+  nba 2026-11-30: 7 games (0 final, 0 with a Kalshi spread)
+  nflprops 2026_wk12: 2/2 upcoming games priced, 5519 markets saved
+  nbaprops 2026-11-29: 0 games pulled now, 10 saved (2 tipping within 3h)
+  ev: 3161 prices vs Pinnacle, 27 at +2% EV or better, 0 newly logged (9785 tracked)
+archive.html: 12 NFL weeks, 49 MLB days
+ml.html: 40 MLB days, 12 NFL weeks, 428 graded games
 lines.html: 28 MLB days, 10 NFL weeks, 234 games
