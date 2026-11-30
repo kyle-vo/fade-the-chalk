@@ -1917,5 +1917,27 @@
 "type": "Rushing Touchdown",
 "q": 1,
 "clock": "3:23"
+},
+"401873091": {
+"week": "2026_wk12",
+"game": "SEA @ SF",
+"time": "2026-11-29T21:25Z",
+"text": "Cooper Kupp 7 Yd pass from Sam Darnold (Jason Myers Kick)",
+"scorer": "Cooper Kupp",
+"team": "SEA",
+"type": "Passing Touchdown",
+"q": 2,
+"clock": "13:11"
+},
+"401873092": {
+"week": "2026_wk12",
+"game": "WSH @ ARI",
+"time": "2026-11-29T21:25Z",
+"text": "Jacory Croskey-Merritt 5 Yd Rush (Drew Stevens Kick)",
+"scorer": "Jacory Croskey-Merritt",
+"team": "WSH",
+"type": "Rushing Touchdown",
+"q": 2,
+"clock": "10:25"
 }
 }
