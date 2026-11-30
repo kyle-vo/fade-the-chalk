@@ -1939,5 +1939,16 @@
 "type": "Rushing Touchdown",
 "q": 2,
 "clock": "10:25"
+},
+"401873086": {
+"week": "2026_wk12",
+"game": "LV @ CLE",
+"time": "2026-11-30T01:20Z",
+"text": "Jerry Jeudy 4 Yd pass from Deshaun Watson (Andre Szmyt Kick)",
+"scorer": "Jerry Jeudy",
+"team": "CLE",
+"type": "Passing Touchdown",
+"q": 2,
+"clock": "0:04"
 }
 }
