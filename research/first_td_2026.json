@@ -1906,5 +1906,16 @@
 "type": "Passing Touchdown",
 "q": 2,
 "clock": "6:18"
+},
+"401873093": {
+"week": "2026_wk12",
+"game": "NE @ LAC",
+"time": "2026-11-29T21:05Z",
+"text": "Omarion Hampton 4 Yd Rush (Cameron Dicker Kick)",
+"scorer": "Omarion Hampton",
+"team": "LAC",
+"type": "Rushing Touchdown",
+"q": 1,
+"clock": "3:23"
 }
 }
