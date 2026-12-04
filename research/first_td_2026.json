@@ -1961,5 +1961,16 @@
 "type": "Rushing Touchdown",
 "q": 2,
 "clock": "12:35"
+},
+"401873096": {
+"week": "2026_wk13",
+"game": "KC @ LAR",
+"time": "2026-12-04T01:15Z",
+"text": "Max Klare 16 Yd pass from Matthew Stafford (Brandon McManus Kick)",
+"scorer": "Max Klare",
+"team": "LAR",
+"type": "Passing Touchdown",
+"q": 2,
+"clock": "8:36"
 }
 }
