@@ -1,48 +1,4 @@
-﻿NFL stats 2026_wk7: 14/14 games (0 new)
-NFL stats 2026_wk8: 14/14 games (0 new)
-NFL stats 2026_wk9: 15/15 games (0 new)
-nba.html: 43 days, showing 2026-12-02: 11 games
-ev.html: 10862 prices now, 351 at +2%+, 11087 tracked (9714 graded)
-book.html: 11 NFL weeks, 151 games
-firsttd.html: weeks 2026_wk1, 2026_wk2, 2026_wk3, 2026_wk4, 2026_wk5, 2026_wk6, 2026_wk7, 2026_wk8, 2026_wk9, 2026_wk10, 2026_wk11, 2026_wk12, 2026_wk13; studied 3565 first-TD and 2226 2+ markets, 177 games for team-first
-  NFL BUF@NE: $21,865 on NE / $59,106 on BUF (3,690 trades)  (partial, game not started)
-  NFL HOU@PIT: $180,642 on PIT / $18,884 on HOU (4,333 trades)  (partial, game not started)
-  NFL DAL@SEA: $24,107 on SEA / $36,515 on DAL (3,749 trades)  (partial, game not started)
-taker tape attached to 448 locked games
-  NFL BUF@NE: $904 on NE / $542 on BUF (29 trades, $5,694 traded)  (partial, game not started)
-  NFL HOU@PIT: $2,599 on PIT / $343 on HOU (45 trades, $6,689 traded)  (partial, game not started)
-  NFL DAL@SEA: $494 on SEA / $411 on DAL (27 trades, $2,120 traded)  (partial, game not started)
-polymarket tape attached to 16 games
-  nba 2026-12-03: 3 games (0 final, 1 with a Kalshi spread)
-  nflprops 2026_wk13: 12/12 upcoming games priced, 2240 markets saved
-  nbaprops 2026-12-02: 0 games pulled now, 11 saved (8 tipping within 3h)
-  ev: 10830 prices vs Pinnacle, 350 at +2% EV or better, 0 newly logged (11087 tracked)
-archive.html: 13 NFL weeks, 49 MLB days
-ml.html: 40 MLB days, 13 NFL weeks, 430 graded games
-lines.html: 28 MLB days, 11 NFL weeks, 248 games
-done 17:07
-=== 2026-12-02 20:05 ===
-  saved nfl_depth.json
-  depth charts: 32 teams
-  saved nfl_team_stats_prev.json
-done
-  NFL Bucky Irving           TB   RB p=0.578 fair -137 heat 44 share 0.319
-  NFL Jaxon Smith-Njigba     SEA  WR p=0.549 fair -122 heat 52 share 0.239
-  NFL D'Andre Swift          CHI  RB p=0.547 fair -121 heat 56 share 0.284
-  NFL Javonte Williams       DAL  RB p=0.547 fair -121 heat 69 share 0.306
-  NFL touchdown props: skipped, 0 credits (already pulled for the Wednesday night window (Wed 17:05))
-  baseball_mlb/batter_home_runs: 0 players priced, 0 on Fliff, 0 Underdog-only (credits used this month: 0)
-key #1 used this run
-snapshot 13 saved for 2026-12-02
-  Kalshi NFL 2026-12-03: 23 players, $311,246 traded
-  Kalshi NFL 2026-12-06: 227 players, $419,922 traded
-  Kalshi NFL 2026-12-07: 18 players, $37 traded
-  ML 2026_wk6: 14/14 graded
-  ML 2026_wk7: 14/14 graded
-  ML 2026_wk8: 14/14 graded
-  ML 2026_wk9: 15/15 graded
-NFL 2026_wk13: kept 0 frozen, refreshed 261, late 0
-NFL stats 2026_wk6: 14/14 games (0 new)
+﻿NFL stats 2026_wk6: 14/14 games (0 new)
 NFL stats 2026_wk7: 14/14 games (0 new)
 NFL stats 2026_wk8: 14/14 games (0 new)
 NFL stats 2026_wk9: 15/15 games (0 new)
@@ -238,6 +194,51 @@ polymarket tape attached to 14 games
   nflprops 2026_wk13: 13/13 upcoming games priced, 4509 markets saved
   nbaprops 2026-12-05: 1 games pulled now, 2 saved (1 tipping within 3h)
   ev: 1940 prices vs Pinnacle, 31 at +2% EV or better, 19 newly logged (11333 tracked)
+archive.html: 13 NFL weeks, 49 MLB days
+ml.html: 40 MLB days, 13 NFL weeks, 431 graded games
+lines.html: 28 MLB days, 11 NFL weeks, 248 games
+done 17:08
+=== 2026-12-05 20:05 ===
+  saved nfl_depth.json
+  depth charts: 32 teams
+  saved nfl_team_stats_prev.json
+done
+  NFL Bucky Irving           TB   RB p=0.582 fair -139 heat 45 share 0.319
+  NFL Jaxon Smith-Njigba     SEA  WR p=0.554 fair -124 heat 52 share 0.24
+  NFL Javonte Williams       DAL  RB p=0.543 fair -119 heat 69 share 0.306
+  NFL D'Andre Swift          CHI  RB p=0.532 fair -114 heat 53 share 0.284
+  NFL touchdown props: skipped, 0 credits (already pulled for the Saturday morning window (Sat 06:06))
+  baseball_mlb/batter_home_runs: 0 players priced, 0 on Fliff, 0 Underdog-only (credits used this month: 0)
+key #6 used this run
+snapshot 20 saved for 2026-12-05
+  Kalshi NFL 2026-12-06: 267 players, $2,021,589 traded
+  Kalshi NFL 2026-12-07: 21 players, $160,947 traded
+  Kalshi NFL 2026-12-10: 2 players, $5 traded
+  ML 2026_wk6: 14/14 graded
+  ML 2026_wk7: 14/14 graded
+  ML 2026_wk8: 14/14 graded
+  ML 2026_wk9: 15/15 graded
+NFL 2026_wk13: kept 17 frozen, refreshed 232, late 0
+NFL stats 2026_wk6: 14/14 games (0 new)
+NFL stats 2026_wk7: 14/14 games (0 new)
+NFL stats 2026_wk8: 14/14 games (0 new)
+NFL stats 2026_wk9: 15/15 games (0 new)
+nba.html: 46 days, showing 2026-12-05: 2 games
+ev.html: 272 prices now, 17 at +2%+, 11334 tracked (10586 graded)
+book.html: 11 NFL weeks, 151 games
+firsttd.html: weeks 2026_wk1, 2026_wk2, 2026_wk3, 2026_wk4, 2026_wk5, 2026_wk6, 2026_wk7, 2026_wk8, 2026_wk9, 2026_wk10, 2026_wk11, 2026_wk12, 2026_wk13; studied 3565 first-TD and 2226 2+ markets, 178 games for team-first
+  NFL BUF@NE: $53,340 on NE / $118,329 on BUF (7,922 trades)  (partial, game not started)
+  NFL HOU@PIT: $232,760 on PIT / $55,296 on HOU (8,724 trades)  (partial, game not started)
+  NFL DAL@SEA: $59,288 on SEA / $98,142 on DAL (8,315 trades)  (partial, game not started)
+taker tape attached to 448 locked games
+  NFL BUF@NE: $18,222 on NE / $4,480 on BUF (123 trades, $94,644 traded)  (partial, game not started)
+  NFL HOU@PIT: $2,943 on PIT / $1,600 on HOU (103 trades, $9,721 traded)  (partial, game not started)
+  NFL DAL@SEA: $739 on SEA / $2,413 on DAL (139 trades, $9,602 traded)  (partial, game not started)
+polymarket tape attached to 14 games
+  nba 2026-12-06: 7 games (0 final, 7 with a Kalshi spread)
+  nflprops 2026_wk13: 13/13 upcoming games priced, 4510 markets saved
+  nbaprops 2026-12-05: 0 games pulled now, 2 saved (0 tipping within 3h)
+  ev: 272 prices vs Pinnacle, 17 at +2% EV or better, 0 newly logged (11334 tracked)
 archive.html: 13 NFL weeks, 49 MLB days
 ml.html: 40 MLB days, 13 NFL weeks, 431 graded games
 lines.html: 28 MLB days, 11 NFL weeks, 248 games
