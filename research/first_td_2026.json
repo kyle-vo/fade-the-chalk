@@ -2005,5 +2005,49 @@
 "type": "Passing Touchdown",
 "q": 1,
 "clock": "14:42"
+},
+"401873098": {
+"week": "2026_wk13",
+"game": "DET @ ATL",
+"time": "2026-12-06T18:00Z",
+"text": "Isaac TeSlaa 38 Yd pass from Jared Goff (Jake Bates Kick)",
+"scorer": "Isaac TeSlaa",
+"team": "DET",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "9:13"
+},
+"401873100": {
+"week": "2026_wk13",
+"game": "JAX @ CHI",
+"time": "2026-12-06T18:00Z",
+"text": "Trevor Lawrence 9 Yd Rush (Cam Little PAT Failed)",
+"scorer": "Trevor Lawrence",
+"team": "JAX",
+"type": "Rushing Touchdown",
+"q": 1,
+"clock": "3:42"
+},
+"401873097": {
+"week": "2026_wk13",
+"game": "CIN @ CLE",
+"time": "2026-12-06T18:00Z",
+"text": "Dylan Sampson 17 Yd Rush (Andre Szmyt Kick)",
+"scorer": "Dylan Sampson",
+"team": "CLE",
+"type": "Rushing Touchdown",
+"q": 1,
+"clock": "13:10"
+},
+"401873099": {
+"week": "2026_wk13",
+"game": "GB @ NO",
+"time": "2026-12-06T18:00Z",
+"text": "Matthew Golden 9 Yd pass from Jordan Love (Trey Smack Kick)",
+"scorer": "Matthew Golden",
+"team": "GB",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "9:29"
 }
 }
