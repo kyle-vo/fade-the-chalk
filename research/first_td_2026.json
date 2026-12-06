@@ -1972,5 +1972,38 @@
 "type": "Passing Touchdown",
 "q": 2,
 "clock": "8:36"
+},
+"401873095": {
+"week": "2026_wk13",
+"game": "SF @ NYG",
+"time": "2026-12-06T18:00Z",
+"text": "Luke Farrell 1 Yd pass from Brock Purdy (Eddy Pineiro PAT Failed)",
+"scorer": "Luke Farrell",
+"team": "SF",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "9:21"
+},
+"401873101": {
+"week": "2026_wk13",
+"game": "LAC @ TB",
+"time": "2026-12-06T18:00Z",
+"text": "Bucky Irving 16 Yd pass from Baker Mayfield (Chase McLaughlin Kick)",
+"scorer": "Bucky Irving",
+"team": "TB",
+"type": "Passing Touchdown",
+"q": 2,
+"clock": "0:35"
+},
+"401873102": {
+"week": "2026_wk13",
+"game": "WSH @ TEN",
+"time": "2026-12-06T18:00Z",
+"text": "Carnell Tate 83 Yd pass from Cam Ward (Joey Slye Kick)",
+"scorer": "Carnell Tate",
+"team": "TEN",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "14:42"
 }
 }
