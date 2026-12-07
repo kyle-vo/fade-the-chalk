@@ -2049,5 +2049,49 @@
 "type": "Passing Touchdown",
 "q": 1,
 "clock": "9:29"
+},
+"401873103": {
+"week": "2026_wk13",
+"game": "MIA @ DEN",
+"time": "2026-12-06T21:05Z",
+"text": "Evan Engram 1 Yd Rush (Wil Lutz Kick)",
+"scorer": "Evan Engram",
+"team": "DEN",
+"type": "Rushing Touchdown",
+"q": 2,
+"clock": "11:14"
+},
+"401873104": {
+"week": "2026_wk13",
+"game": "PHI @ ARI",
+"time": "2026-12-06T21:05Z",
+"text": "Tyler Allgeier 9 Yd Rush (Chad Ryland Kick)",
+"scorer": "Tyler Allgeier",
+"team": "ARI",
+"type": "Rushing Touchdown",
+"q": 1,
+"clock": "8:05"
+},
+"401873105": {
+"week": "2026_wk13",
+"game": "BUF @ NE",
+"time": "2026-12-06T21:25Z",
+"text": "Eli Raridon 1 Yd pass from Tommy DeVito (Andy Borregales Kick)",
+"scorer": "Eli Raridon",
+"team": "NE",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "11:59"
+},
+"401873106": {
+"week": "2026_wk13",
+"game": "CAR @ MIN",
+"time": "2026-12-06T21:25Z",
+"text": "Justin Jefferson 64 Yd pass from Kirk Cousins (Will Reichard Kick)",
+"scorer": "Justin Jefferson",
+"team": "MIN",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "2:38"
 }
 }
