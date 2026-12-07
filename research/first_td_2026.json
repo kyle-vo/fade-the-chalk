@@ -2093,5 +2093,16 @@
 "type": "Passing Touchdown",
 "q": 1,
 "clock": "2:38"
+},
+"401873107": {
+"week": "2026_wk13",
+"game": "HOU @ PIT",
+"time": "2026-12-07T01:20Z",
+"text": "Pat Freiermuth 5 Yd pass from Mason Rudolph (Chris Boswell Kick)",
+"scorer": "Pat Freiermuth",
+"team": "PIT",
+"type": "Passing Touchdown",
+"q": 2,
+"clock": "0:05"
 }
 }
