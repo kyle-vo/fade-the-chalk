@@ -2104,5 +2104,16 @@
 "type": "Passing Touchdown",
 "q": 2,
 "clock": "0:05"
+},
+"401873108": {
+"week": "2026_wk13",
+"game": "DAL @ SEA",
+"time": "2026-12-08T01:15Z",
+"text": "CeeDee Lamb 67 Yd pass from Dak Prescott (Brandon Aubrey Kick)",
+"scorer": "CeeDee Lamb",
+"team": "DAL",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "13:32"
 }
 }
