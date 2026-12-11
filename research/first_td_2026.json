@@ -2115,5 +2115,16 @@
 "type": "Passing Touchdown",
 "q": 1,
 "clock": "13:32"
+},
+"401873109": {
+"week": "2026_wk14",
+"game": "MIN @ NE",
+"time": "2026-12-11T01:15Z",
+"text": "Jordan Mason 3 Yd Rush (Will Reichard Kick)",
+"scorer": "Jordan Mason",
+"team": "MIN",
+"type": "Rushing Touchdown",
+"q": 3,
+"clock": "6:09"
 }
 }
