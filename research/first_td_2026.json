@@ -2126,5 +2126,82 @@
 "type": "Rushing Touchdown",
 "q": 3,
 "clock": "6:09"
+},
+"401873117": {
+"week": "2026_wk14",
+"game": "TEN @ DET",
+"time": "2026-12-13T18:00Z",
+"text": "Jared Goff 1 Yd Rush (Jake Bates Kick)",
+"scorer": "Jared Goff",
+"team": "DET",
+"type": "Rushing Touchdown",
+"q": 1,
+"clock": "3:29"
+},
+"401873114": {
+"week": "2026_wk14",
+"game": "IND @ PHI",
+"time": "2026-12-13T18:00Z",
+"text": "Quez Watkins 41 Yd pass from Anthony Richardson Sr. (Spencer Shrader Kick)",
+"scorer": "Quez Watkins",
+"team": "IND",
+"type": "Passing Touchdown",
+"q": 2,
+"clock": "5:27"
+},
+"401873115": {
+"week": "2026_wk14",
+"game": "NO @ CAR",
+"time": "2026-12-13T18:00Z",
+"text": "Tommy Tremble 16 Yd pass from Bryce Young (Ryan Fitzgerald Kick)",
+"scorer": "Tommy Tremble",
+"team": "CAR",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "10:54"
+},
+"401873119": {
+"week": "2026_wk14",
+"game": "KC @ CIN",
+"time": "2026-12-13T18:00Z",
+"text": "Joe Burrow 1 Yd Rush (Evan McPherson Kick)",
+"scorer": "Joe Burrow",
+"team": "CIN",
+"type": "Rushing Touchdown",
+"q": 2,
+"clock": "10:06"
+},
+"401873111": {
+"week": "2026_wk14",
+"game": "CHI @ MIA",
+"time": "2026-12-13T18:00Z",
+"text": "Kalif Raymond 30 Yd pass from Caleb Williams (Cairo Santos Kick)",
+"scorer": "Kalif Raymond",
+"team": "CHI",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "4:36"
+},
+"401873110": {
+"week": "2026_wk14",
+"game": "ATL @ CLE",
+"time": "2026-12-13T18:00Z",
+"text": "Raheim Sanders 33 Yd Rush (Andre Szmyt Kick)",
+"scorer": "Raheim Sanders",
+"team": "CLE",
+"type": "Rushing Touchdown",
+"q": 1,
+"clock": "8:41"
+},
+"401873113": {
+"week": "2026_wk14",
+"game": "HOU @ WSH",
+"time": "2026-12-13T18:00Z",
+"text": "Xavier Hutchinson 6 Yd pass from C.J. Stroud (Ka'imi Fairbairn Kick)",
+"scorer": "Xavier Hutchinson",
+"team": "HOU",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "8:40"
 }
 }
