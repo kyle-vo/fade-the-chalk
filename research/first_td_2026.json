@@ -2203,5 +2203,27 @@
 "type": "Passing Touchdown",
 "q": 1,
 "clock": "8:40"
+},
+"401873116": {
+"week": "2026_wk14",
+"game": "TB @ BAL",
+"time": "2026-12-13T18:00Z",
+"text": "Josh Cuevas 4 Yd pass from Jacoby Brissett (Riley Patterson PAT Failed)",
+"scorer": "Josh Cuevas",
+"team": "BAL",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "8:38"
+},
+"401873112": {
+"week": "2026_wk14",
+"game": "DEN @ NYJ",
+"time": "2026-12-13T18:00Z",
+"text": "Pat Bryant 20 Yd pass from Bo Nix (Wil Lutz Kick)",
+"scorer": "Pat Bryant",
+"team": "DEN",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "2:13"
 }
 }
