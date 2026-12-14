@@ -2225,5 +2225,38 @@
 "type": "Passing Touchdown",
 "q": 1,
 "clock": "2:13"
+},
+"401873118": {
+"week": "2026_wk14",
+"game": "LAC @ LV",
+"time": "2026-12-13T21:05Z",
+"text": "Ladd McConkey 19 Yd pass from Justin Herbert (Cameron Dicker Kick)",
+"scorer": "Ladd McConkey",
+"team": "LAC",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "8:45"
+},
+"401873120": {
+"week": "2026_wk14",
+"game": "LAR @ SF",
+"time": "2026-12-13T21:25Z",
+"text": "George Kittle 13 Yd pass from Brock Purdy (Eddy Pineiro Kick)",
+"scorer": "George Kittle",
+"team": "SF",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "4:15"
+},
+"401873121": {
+"week": "2026_wk14",
+"game": "NYG @ SEA",
+"time": "2026-12-13T21:25Z",
+"text": "Zach Charbonnet 6 Yd pass from Sam Darnold (Jason Myers Kick)",
+"scorer": "Zach Charbonnet",
+"team": "SEA",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "8:12"
 }
 }
