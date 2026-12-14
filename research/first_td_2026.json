@@ -2258,5 +2258,16 @@
 "type": "Passing Touchdown",
 "q": 1,
 "clock": "8:12"
+},
+"401873122": {
+"week": "2026_wk14",
+"game": "BUF @ GB",
+"time": "2026-12-14T01:20Z",
+"text": "James Cook III 13 Yd pass from Josh Allen (Tyler Bass Kick)",
+"scorer": "James Cook III",
+"team": "BUF",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "10:17"
 }
 }
