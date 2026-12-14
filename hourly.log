@@ -1,45 +1,4 @@
-﻿  NFL NYG@SEA: $2,727 on SEA / $2,258 on NYG (151 trades, $13,635 traded)  (partial, game not started)
-  NFL BUF@GB: $3,267 on GB / $3,895 on BUF (171 trades, $14,219 traded)  (partial, game not started)
-  NFL PIT@JAX: $2,240 on JAX / $755 on PIT (70 trades, $5,696 traded)  (partial, game not started)
-polymarket tape attached to 15 games
-  nba 2026-12-14: 11 games (0 final, 0 with a Kalshi spread)
-  nflprops 2026_wk14: 5/5 upcoming games priced, 5109 markets saved
-  nbaprops 2026-12-13: 0 games pulled now, 2 saved (2 tipping within 3h)
-  ev: 2672 prices vs Pinnacle, 28 at +2% EV or better, 1 newly logged (12580 tracked)
-archive.html: 14 NFL weeks, 49 MLB days
-ml.html: 40 MLB days, 14 NFL weeks, 445 graded games
-lines.html: 28 MLB days, 12 NFL weeks, 263 games
-done 11:08
-=== 2026-12-13 14:06 ===
-git : Updating files:  51% (54/104)
-At C:\Users\Kyle\OneDrive\Desktop\FadeTheChalk\hourly.ps1:7 char:1
-+ git pull -q --no-rebase -X theirs origin main 2>&1 | Out-File $log -A ...
-+ ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
-    + CategoryInfo          : NotSpecified: (Updating files:  51% (54/104):String) [], RemoteException
-    + FullyQualifiedErrorId : NativeCommandError
- 
-Updating files:  52% (55/104)
-Updating files:  53% (56/104)
-Updating files:  54% (57/104)
-Updating files:  55% (58/104)
-Updating files:  56% (59/104)
-Updating files:  57% (60/104)
-Updating files:  58% (61/104)
-Updating files:  59% (62/104)
-Updating files:  60% (63/104)
-Updating files:  61% (64/104)
-Updating files:  62% (65/104)
-Updating files:  63% (66/104)
-Updating files:  64% (67/104)
-Updating files:  65% (68/104)
-Updating files:  66% (69/104)
-Updating files:  67% (70/104)
-Updating files:  68% (71/104)
-Updating files:  69% (72/104)
-Updating files:  70% (73/104)
-Updating files:  71% (74/104)
-Updating files:  72% (75/104)
-Updating files:  73% (76/104)
+﻿Updating files:  73% (76/104)
 Updating files:  74% (77/104)
 Updating files:  75% (78/104)
 Updating files:  76% (80/104)
@@ -234,6 +193,47 @@ polymarket tape attached to 14 games
   nflprops 2026_wk14: 1/1 upcoming games priced, 5164 markets saved
   nbaprops 2026-12-14: 0 games pulled now, 0 saved (0 tipping within 3h)
   nbabox 2026-12-13: 1 games added
+  ev: 74 prices vs Pinnacle, 0 at +2% EV or better, 0 newly logged (12723 tracked)
+archive.html: 14 NFL weeks, 49 MLB days
+ml.html: 40 MLB days, 14 NFL weeks, 458 graded games
+lines.html: 28 MLB days, 12 NFL weeks, 263 games
+done 23:06
+=== 2026-12-14 02:05 ===
+  saved nfl_depth.json
+  depth charts: 32 teams
+  saved nfl_team_stats_prev.json
+done
+  NFL James Cook III         BUF  RB p=0.545 fair -120 heat 71 share 0.312
+  NFL Chuba Hubbard          CAR  RB p=0.543 fair -119 heat 40 share 0.309
+  NFL Tony Pollard           TEN  RB p=0.534 fair -115 heat 40 share 0.302
+  NFL Christian McCaffrey    SF   RB p=0.534 fair -114 heat 77 share 0.302
+  NFL touchdown props: skipped, 0 credits (already pulled for the Sunday night window (Sun 17:05))
+  baseball_mlb/batter_home_runs: 0 players priced, 0 on Fliff, 0 Underdog-only (credits used this month: 0)
+key #2 used this run
+snapshot 3 saved for 2026-12-14
+  Kalshi NFL 2026-12-14: 24 players, $391,958 traded
+  Kalshi NFL 2026-12-17: 22 players, $6,750 traded
+  ML 2026_wk6: 14/14 graded
+  ML 2026_wk7: 14/14 graded
+  ML 2026_wk8: 14/14 graded
+  ML 2026_wk9: 15/15 graded
+NFL 2026_wk14: kept 256 frozen, refreshed 18, late 0
+NFL stats 2026_wk6: 14/14 games (0 new)
+NFL stats 2026_wk7: 14/14 games (0 new)
+NFL stats 2026_wk8: 14/14 games (0 new)
+NFL stats 2026_wk9: 15/15 games (0 new)
+nba.html: 54 days, showing 2026-12-14: 11 games
+ev.html: 74 prices now, 0 at +2%+, 12723 tracked (11941 graded)
+book.html: 12 NFL weeks, 165 games
+firsttd.html: weeks 2026_wk1, 2026_wk2, 2026_wk3, 2026_wk4, 2026_wk5, 2026_wk6, 2026_wk7, 2026_wk8, 2026_wk9, 2026_wk10, 2026_wk11, 2026_wk12, 2026_wk13, 2026_wk14; studied 3565 first-TD and 2226 2+ markets, 205 games for team-first
+  NFL PIT@JAX: $281,320 on JAX / $371,833 on PIT (24,927 trades)  (partial, game not started)
+taker tape attached to 463 locked games
+  polymarket v2: keys ['data', 'pagination'] trade keys ['proxy_wallet', 'side', 'token_id', 'condition_id', 'size', 'price', 'timestamp', 'title', 'slug', 'icon'] pagination {'limit': 500, 'offset': 0, 'has_more': False, 'next_cursor': None}
+  NFL PIT@JAX: $5,141 on JAX / $5,428 on PIT (252 trades, $24,973 traded)  (partial, game not started)
+polymarket tape attached to 14 games
+  nba 2026-12-15: 2 games (0 final, 0 with a Kalshi spread); no Kalshi moneyline yet: DEN@POR
+  nflprops 2026_wk14: 1/1 upcoming games priced, 5164 markets saved
+  nbaprops 2026-12-14: 0 games pulled now, 0 saved (0 tipping within 3h)
   ev: 74 prices vs Pinnacle, 0 at +2% EV or better, 0 newly logged (12723 tracked)
 archive.html: 14 NFL weeks, 49 MLB days
 ml.html: 40 MLB days, 14 NFL weeks, 458 graded games
