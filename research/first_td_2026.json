@@ -2269,5 +2269,16 @@
 "type": "Passing Touchdown",
 "q": 1,
 "clock": "10:17"
+},
+"401873123": {
+"week": "2026_wk14",
+"game": "PIT @ JAX",
+"time": "2026-12-15T01:15Z",
+"text": "J.K. Dobbins 8 Yd Rush (Cam Little Kick)",
+"scorer": "J.K. Dobbins",
+"team": "JAX",
+"type": "Rushing Touchdown",
+"q": 2,
+"clock": "6:53"
 }
 }
