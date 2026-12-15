@@ -97,8 +97,10 @@ def pick_strike(ms, side_code, line, sport, kind):
     exact = [m for m in cands if abs(f(m.get('floor_strike')) - line) < 0.01]
     if exact: return exact[0], 0.0
     near = [m for m in cands if abs(f(m.get('floor_strike')) - line) <= 0.51]
+    # Kalshi sometimes skips the strikes around Pinnacle's line (SF -11.5 at LAC: Kalshi had 10.5 and 13.5 only): then the closest one within a point
+    if not near: near = [m for m in cands if abs(f(m.get('floor_strike')) - line) <= 1.01]
     if not near: return None, 0.0
-    m = max(near, key=lambda m: f(m.get('volume_fp')))
+    m = min(near, key=lambda m: (round(abs(f(m.get('floor_strike')) - line), 2), -f(m.get('volume_fp'))))   # nearest first, then most traded
     return m, f(m.get('floor_strike')) - line          # + means Kalshi's line is higher than Pinnacle's
 
 def build(sport, lock_rows, now):
