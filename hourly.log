@@ -1,50 +1,4 @@
-﻿  NFL DAL@LAR: $27,372 on LAR / $21,569 on DAL (2,648 trades)  (partial, game not started)
-  NFL DET@MIN: $136,995 on MIN / $44,003 on DET (4,242 trades)  (partial, game not started)
-  NFL NE@KC: $40,364 on KC / $20,958 on NE (2,858 trades)  (partial, game not started)
-taker tape attached to 479 locked games
-  NFL DAL@LAR: $627 on LAR / $512 on DAL (59 trades, $2,491 traded)  (partial, game not started)
-  NFL DET@MIN: $6,746 on MIN / $1,723 on DET (93 trades, $15,138 traded)  (partial, game not started)
-  NFL NE@KC: $276 on KC / $157 on NE (33 trades, $1,175 traded)  (partial, game not started)
-polymarket tape attached to 17 games
-  nflprops 2026_wk15: 15/15 upcoming games priced, 3339 markets saved
-  nbaprops 2026-12-16: 0 games pulled now, 13 saved (0 tipping within 3h)
-  nbabox 2026-12-16: 2 games added
-  ev: 280 prices vs Pinnacle, 8 at +2% EV or better, 0 newly logged (14481 tracked)
-archive.html: 15 NFL weeks, 49 MLB days
-ml.html: 40 MLB days, 15 NFL weeks, 459 graded games
-lines.html: 28 MLB days, 13 NFL weeks, 279 games
-done 20:07
-=== 2026-12-16 23:09 ===
-  saved nfl_depth.json
-  depth charts: 32 teams
-  saved nfl_team_stats_prev.json
-done
-  NFL D'Andre Swift          CHI  RB p=0.553 fair -124 heat 60 share 0.262
-  NFL Javonte Williams       DAL  RB p=0.550 fair -122 heat 72 share 0.29
-  NFL Chase Brown            CIN  RB p=0.542 fair -119 heat 69 share 0.23
-  NFL Bucky Irving           TB   RB p=0.527 fair -111 heat 43 share 0.266
-  NFL touchdown props: skipped, 0 credits (already pulled for the Wednesday night window (Wed 17:05))
-  baseball_mlb/batter_home_runs: 0 players priced, 0 on Fliff, 0 Underdog-only (credits used this month: 0)
-key #5 used this run
-snapshot 26 saved for 2026-12-16
-  Kalshi NFL 2026-12-17: 25 players, $330,391 traded
-  Kalshi NFL 2026-12-19: 42 players, $53,081 traded
-  Kalshi NFL 2026-12-20: 244 players, $285,642 traded
-  Kalshi NFL 2026-12-21: 17 players, $172 traded
-  ML 2026_wk6: 14/14 graded
-  ML 2026_wk7: 14/14 graded
-  ML 2026_wk8: 14/14 graded
-  ML 2026_wk9: 15/15 graded
-NFL 2026_wk15: kept 0 frozen, refreshed 314, late 0
-NFL stats 2026_wk6: 14/14 games (0 new)
-NFL stats 2026_wk7: 14/14 games (0 new)
-NFL stats 2026_wk8: 14/14 games (0 new)
-NFL stats 2026_wk9: 15/15 games (0 new)
-nba.html: 56 days, showing 2026-12-17: 3 games
-ev.html: 294 prices now, 6 at +2%+, 14481 tracked (13599 graded)
-book.html: 13 NFL weeks, 181 games
-firsttd.html: weeks 2026_wk1, 2026_wk2, 2026_wk3, 2026_wk4, 2026_wk5, 2026_wk6, 2026_wk7, 2026_wk8, 2026_wk9, 2026_wk10, 2026_wk11, 2026_wk12, 2026_wk13, 2026_wk14, 2026_wk15; studied 3565 first-TD and 2226 2+ markets, 206 games for team-first
-  NFL DAL@LAR: $27,740 on LAR / $22,052 on DAL (2,726 trades)  (partial, game not started)
+﻿  NFL DAL@LAR: $27,740 on LAR / $22,052 on DAL (2,726 trades)  (partial, game not started)
   NFL DET@MIN: $137,788 on MIN / $45,773 on DET (4,372 trades)  (partial, game not started)
   NFL NE@KC: $41,155 on KC / $21,433 on NE (2,943 trades)  (partial, game not started)
 taker tape attached to 479 locked games
@@ -240,6 +194,52 @@ polymarket tape attached to 17 games
   nflprops 2026_wk15: 15/15 upcoming games priced, 3952 markets saved
   nbaprops 2026-12-17: 0 games pulled now, 0 saved (0 tipping within 3h)
   ev: 304 prices vs Pinnacle, 13 at +2% EV or better, 0 newly logged (14485 tracked)
+archive.html: 15 NFL weeks, 49 MLB days
+ml.html: 40 MLB days, 15 NFL weeks, 459 graded games
+lines.html: 28 MLB days, 13 NFL weeks, 279 games
+done 11:07
+=== 2026-12-17 14:05 ===
+  saved nfl_depth.json
+  depth charts: 32 teams
+  saved nfl_team_stats_prev.json
+done
+  NFL Tony Pollard           TEN  RB p=0.565 fair -130 heat 44 share 0.308
+  NFL D'Andre Swift          CHI  RB p=0.553 fair -124 heat 60 share 0.262
+  NFL Javonte Williams       DAL  RB p=0.550 fair -122 heat 72 share 0.29
+  NFL Chase Brown            CIN  RB p=0.545 fair -120 heat 69 share 0.232
+  NFL touchdown props: skipped, 0 credits (outside the Wed-night / Sat-morning / Sun-night windows)
+  baseball_mlb/batter_home_runs: 0 players priced, 0 on Fliff, 0 Underdog-only (credits used this month: 0)
+key #10 used this run
+snapshot 18 saved for 2026-12-17
+  Kalshi NFL 2026-12-17: 25 players, $1,326,143 traded
+  Kalshi NFL 2026-12-19: 42 players, $136,858 traded
+  Kalshi NFL 2026-12-20: 247 players, $677,531 traded
+  Kalshi NFL 2026-12-21: 17 players, $4,585 traded
+  ML 2026_wk6: 14/14 graded
+  ML 2026_wk7: 14/14 graded
+  ML 2026_wk8: 14/14 graded
+  ML 2026_wk9: 15/15 graded
+NFL 2026_wk15: kept 0 frozen, refreshed 310, late 0
+NFL stats 2026_wk6: 14/14 games (0 new)
+NFL stats 2026_wk7: 14/14 games (0 new)
+NFL stats 2026_wk8: 14/14 games (0 new)
+NFL stats 2026_wk9: 15/15 games (0 new)
+nba.html: 57 days, showing 2026-12-17: 3 games
+ev.html: 3623 prices now, 60 at +2%+, 14535 tracked (13599 graded)
+book.html: 13 NFL weeks, 181 games
+firsttd.html: weeks 2026_wk1, 2026_wk2, 2026_wk3, 2026_wk4, 2026_wk5, 2026_wk6, 2026_wk7, 2026_wk8, 2026_wk9, 2026_wk10, 2026_wk11, 2026_wk12, 2026_wk13, 2026_wk14, 2026_wk15; studied 3565 first-TD and 2226 2+ markets, 206 games for team-first
+  NFL DAL@LAR: $30,651 on LAR / $24,149 on DAL (2,998 trades)  (partial, game not started)
+  NFL DET@MIN: $141,306 on MIN / $52,284 on DET (4,911 trades)  (partial, game not started)
+  NFL NE@KC: $45,075 on KC / $24,397 on NE (3,292 trades)  (partial, game not started)
+taker tape attached to 479 locked games
+  NFL DAL@LAR: $680 on LAR / $553 on DAL (65 trades, $2,686 traded)  (partial, game not started)
+  NFL DET@MIN: $6,854 on MIN / $1,813 on DET (115 trades, $15,557 traded)  (partial, game not started)
+  NFL NE@KC: $294 on KC / $169 on NE (37 trades, $1,266 traded)  (partial, game not started)
+polymarket tape attached to 17 games
+  nba 2026-12-18: 12 games (0 final, 5 with a Kalshi spread)
+  nflprops 2026_wk15: 15/15 upcoming games priced, 4037 markets saved
+  nbaprops 2026-12-17: 0 games pulled now, 2 saved (2 tipping within 3h)
+  ev: 3625 prices vs Pinnacle, 60 at +2% EV or better, 0 newly logged (14535 tracked)
 archive.html: 15 NFL weeks, 49 MLB days
 ml.html: 40 MLB days, 15 NFL weeks, 459 graded games
 lines.html: 28 MLB days, 13 NFL weeks, 279 games
