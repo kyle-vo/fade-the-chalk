@@ -2280,5 +2280,16 @@
 "type": "Rushing Touchdown",
 "q": 2,
 "clock": "6:53"
+},
+"401873124": {
+"week": "2026_wk15",
+"game": "SF @ LAC",
+"time": "2026-12-18T01:15Z",
+"text": "Christian McCaffrey 50 Yd pass from Brock Purdy (Eddy Pineiro Kick)",
+"scorer": "Christian McCaffrey",
+"team": "SF",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "10:36"
 }
 }
