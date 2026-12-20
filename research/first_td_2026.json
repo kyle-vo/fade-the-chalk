@@ -2302,5 +2302,16 @@
 "type": "Rushing Touchdown",
 "q": 2,
 "clock": "11:13"
+},
+"401873126": {
+"week": "2026_wk15",
+"game": "CHI @ BUF",
+"time": "2026-12-20T01:20Z",
+"text": "Kyle Monangai 18 Yd Rush (Cairo Santos Kick)",
+"scorer": "Kyle Monangai",
+"team": "CHI",
+"type": "Rushing Touchdown",
+"q": 1,
+"clock": "11:20"
 }
 }
