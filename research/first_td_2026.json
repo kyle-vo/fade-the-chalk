@@ -2313,5 +2313,93 @@
 "type": "Rushing Touchdown",
 "q": 1,
 "clock": "11:20"
+},
+"401873131": {
+"week": "2026_wk15",
+"game": "IND @ TEN",
+"time": "2026-12-20T18:00Z",
+"text": "Elic Ayomanor 10 Yd pass from Cam Ward (Joey Slye Kick)",
+"scorer": "Elic Ayomanor",
+"team": "TEN",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "10:33"
+},
+"401873129": {
+"week": "2026_wk15",
+"game": "CIN @ CAR",
+"time": "2026-12-20T18:00Z",
+"text": "Tetairoa McMillan 56 Yd pass from Bryce Young (Ryan Fitzgerald Kick)",
+"scorer": "Tetairoa McMillan",
+"team": "CAR",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "10:32"
+},
+"401873127": {
+"week": "2026_wk15",
+"game": "ATL @ WSH",
+"time": "2026-12-20T18:00Z",
+"text": "Treylon Burks 13 Yd pass from Jayden Daniels (Drew Stevens Kick)",
+"scorer": "Treylon Burks",
+"team": "WSH",
+"type": "Passing Touchdown",
+"q": 2,
+"clock": "5:15"
+},
+"401873128": {
+"week": "2026_wk15",
+"game": "BAL @ PIT",
+"time": "2026-12-20T18:00Z",
+"text": "Derrick Henry 12 Yd Rush (Tyler Loop Kick)",
+"scorer": "Derrick Henry",
+"team": "BAL",
+"type": "Rushing Touchdown",
+"q": 2,
+"clock": "3:34"
+},
+"401873133": {
+"week": "2026_wk15",
+"game": "MIA @ GB",
+"time": "2026-12-20T18:00Z",
+"text": "Jordan Love 12 Yd Rush (Trey Smack Kick)",
+"scorer": "Jordan Love",
+"team": "GB",
+"type": "Rushing Touchdown",
+"q": 2,
+"clock": "11:27"
+},
+"401873130": {
+"week": "2026_wk15",
+"game": "CLE @ NYG",
+"time": "2026-12-20T18:00Z",
+"text": "Raheim Sanders 1 Yd Rush (Andre Szmyt Kick)",
+"scorer": "Raheim Sanders",
+"team": "CLE",
+"type": "Rushing Touchdown",
+"q": 2,
+"clock": "8:33"
+},
+"401873132": {
+"week": "2026_wk15",
+"game": "JAX @ HOU",
+"time": "2026-12-20T18:00Z",
+"text": "Bhayshul Tuten 4 Yd Rush (Cam Little Kick)",
+"scorer": "Bhayshul Tuten",
+"team": "JAX",
+"type": "Rushing Touchdown",
+"q": 2,
+"clock": "1:55"
+},
+"401873134": {
+"week": "2026_wk15",
+"game": "NO @ TB",
+"time": "2026-12-20T18:00Z",
+"text": "Sean Tucker 1 Yd Rush (Chase McLaughlin Kick)",
+"scorer": "Sean Tucker",
+"team": "TB",
+"type": "Rushing Touchdown",
+"q": 2,
+"clock": "13:34"
 }
 }
