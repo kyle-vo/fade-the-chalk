@@ -2401,5 +2401,38 @@
 "type": "Rushing Touchdown",
 "q": 2,
 "clock": "13:34"
+},
+"401873136": {
+"week": "2026_wk15",
+"game": "DAL @ LAR",
+"time": "2026-12-20T21:25Z",
+"text": "Dak Prescott 1 Yd Rush (Brandon Aubrey PAT Failed)",
+"scorer": "Dak Prescott",
+"team": "DAL",
+"type": "Rushing Touchdown",
+"q": 2,
+"clock": "10:36"
+},
+"401873137": {
+"week": "2026_wk15",
+"game": "DEN @ LV",
+"time": "2026-12-20T21:25Z",
+"text": "Jonah Coleman 2 Yd Rush (Wil Lutz Kick)",
+"scorer": "Jonah Coleman",
+"team": "DEN",
+"type": "Rushing Touchdown",
+"q": 2,
+"clock": "14:56"
+},
+"401873135": {
+"week": "2026_wk15",
+"game": "NYJ @ ARI",
+"time": "2026-12-20T21:05Z",
+"text": "Mason Taylor 4 Yd pass from Geno Smith (Jason Sanders Kick)",
+"scorer": "Mason Taylor",
+"team": "NYJ",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "4:58"
 }
 }
