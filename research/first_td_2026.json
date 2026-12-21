@@ -2434,5 +2434,16 @@
 "type": "Passing Touchdown",
 "q": 1,
 "clock": "4:58"
+},
+"401873138": {
+"week": "2026_wk15",
+"game": "DET @ MIN",
+"time": "2026-12-21T01:20Z",
+"text": "Jordan Addison 28 Yd pass from Kirk Cousins (Will Reichard Kick)",
+"scorer": "Jordan Addison",
+"team": "MIN",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "3:27"
 }
 }
