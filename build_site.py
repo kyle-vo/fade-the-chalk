@@ -337,15 +337,21 @@ function verdict(r){
     //   BET   = no TD yet this season in 2+ games, his team has LESS of the crowd's spread $, under 35c: 23.7% scored vs 17.6% cost, +37% on 152 (wk3 +64, wk4 +26, wk5 +25)
     //   AVOID = scored earlier this season but blanked his last game: 23.0% vs 30.4%, -34% on 165 (red every week: -29, -53, -14)
     //   LEAN  = no TD yet in 2+ games, spread money not in yet: +13% on 40. Small.   (Form = games played and TD games from the graded weeks before this one.)
+    // Re-checked 2026-12-22 on weeks 3-15 (2,931 priced player-games): BET 75-292, +35.5% (weeks 3-7 +31%, 8-15 +41%; up in 9 of 13 weeks). Added LEANs:
+    //   no TD yet, under 35c, on the team with MORE of the spread $: +12% (both halves);  the site's model 5-10 pts above the price: positive in both halves
+    //   (10+ above lost: -24%). AVOID stays a 'don't bet YES' (they score a little under their price); betting NO on them was -2%.
     //   Retired: WR/TE on a crowd-backed favorite (-0.1% overall, -31% when the spread crowd was against his team) and every primetime TE (+13% on 38, 2 of 4 weeks).
     const pos = (r.pos || '').slice(0, 2), px = r.kalshi != null ? r.kalshi : implied(r.book), sp = r.spTeam;
     const noTD = r.gp26 >= 2 && r.td26 === 0, cold = r.td26 >= 1 && r.lastTD === 0;
+    const medge = r.prob != null && px != null ? r.prob - px : null;   // the site's TD model minus the price
     if (noTD && sp != null && sp < .5 && px != null && px < .35) v = 'BET';
     else if (cold) v = 'AVOID';
-    else if (noTD && sp == null) v = 'LEAN';
+    else if (noTD && px != null && px < .35 && (sp == null || sp >= .5)) v = 'LEAN';         // Dec 22: no TD yet on the crowd's team still +12% (both halves)
+    else if (medge != null && medge >= .05 && medge < .10) v = 'LEAN';                       // Dec 22: model 5-10 pts above the price; 10+ above lost (-24%)
     why = [noTD ? 'no TD yet in ' + r.gp26 + ' games: the market has been underpricing these' : cold ? 'scored earlier this year, blanked last game: the market has been overpricing these' : r.gp26 ? r.td26 + ' TD games in ' + r.gp26 : 'no 2026 games graded yet',
            sp == null ? 'no spread money yet' : Math.round(sp * 100) + '% of the spread money on ' + r.team + (sp < .5 ? ' (the side the crowd is fading)' : ''),
-           noTD && px != null && px >= .35 ? 'priced 35c+: too short for this rule' : ''].filter(Boolean).join(' · ');
+           noTD && px != null && px >= .35 ? 'priced 35c+: too short for this rule' : '',
+           medge != null && medge >= .05 ? 'our model ' + Math.round(r.prob * 100) + '% vs ' + Math.round(px * 100) + 'c' + (medge >= .10 ? ' (10+ above: the model overshoots there, not a lean)' : '') : ''].filter(Boolean).join(' · ');
   } else if (edge != null) {
     if (edge >= .04 && heat < 45) v = 'SLEEPER'; else if (edge >= .03) v = 'VALUE';
     else if (e.pub !== undefined && e.pub !== '' && +e.pub >= 60 && edge < 0) v = 'FADE';
@@ -551,8 +557,10 @@ function verdict(r){
     else if (r.teamFav === true && px != null && sl >= 1 && sl <= 4 && tp != null && tp >= .65) v = 'BET';
     else if (r.teamFav === true && px != null) v = 'LEAN'; }
   else { const px = r.kalshi != null ? r.kalshi : imp(r.book), sp = r.spTeam, noTD = r.gp26 >= 2 && r.td26 === 0, cold = r.td26 >= 1 && r.lastTD === 0;
+    const medge = r.prob != null && px != null ? r.prob - px : null;
     if (noTD && sp != null && sp < .5 && px != null && px < .35) v = 'BET';
-    else if (cold) v = 'AVOID'; else if (noTD && sp == null) v = 'LEAN'; }
+    else if (cold) v = 'AVOID'; else if (noTD && px != null && px < .35 && (sp == null || sp >= .5)) v = 'LEAN';
+    else if (medge != null && medge >= .05 && medge < .10) v = 'LEAN'; }
   return { v };
 }
 // the touchdown verdict used Oct 5-15, kept so the scorecard keeps comparing it with the new one

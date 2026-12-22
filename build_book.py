@@ -18,7 +18,7 @@ def board_verdict(s, fav_side, t):
     sf, sd = s.get('tapeFav$', 0), s.get('tapeDog$', 0); tot = sf + sd
     if not tot: return None, None
     side = fav_side if sf < sd else 'dog'
-    v = 'PASS (wait)' if tot < 100000 else 'STRONG BET' if prime(t) else 'BET' if tot >= 300000 else 'PASS'
+    v = 'PASS (wait)' if tot < 100000 else 'LEAN' if (prime(t) or tot >= 300000) else 'PASS'   # was STRONG BET / BET until Dec 22 (83-78 for the season)
     return side, v
 
 def game(r, m):
@@ -150,7 +150,7 @@ def strat_row(name, gs, side_key, hit_key):
 board_gs = [g for g in allg if g['boardV'] and not g['boardV'].startswith('PASS')]
 strats = ''.join([strat_row('Against the book’s worst result', allg, 'antiSide', 'antiHit'),
                   strat_row('The book’s side (wins in its best result)', allg, 'bookSide', 'bookHit'),
-                  strat_row('The board’s BET / STRONG BET (fade the spread $)', board_gs, 'board', 'boardHit')])
+                  strat_row('The board’s pick (fade the spread $; LEAN since Dec 22)', board_gs, 'board', 'boardHit')])
 weekly = ''.join(f'<tr><td>Week {w.split("wk")[1]}</td><td class="num">{sum(g["act"] is not None for g in weeks[w])}</td><td class="num {"pos" if n >= 0 else "neg"}">{signed(n)}</td><td class="num">{sum(1 for g in weeks[w] if g["act"] is not None and g["res"][g["act"]]["net"] > 0)}</td></tr>'
                  for w in sorted(weeks, key=lambda w: int(w.split('wk')[1])) for n in [sum(g['res'][g['act']]['net'] for g in weeks[w] if g['act'] is not None)] if any(g['act'] is not None for g in weeks[w]))
 def season_row(name, gs):
