@@ -2445,5 +2445,16 @@
 "type": "Passing Touchdown",
 "q": 1,
 "clock": "3:27"
+},
+"401873139": {
+"week": "2026_wk15",
+"game": "NE @ KC",
+"time": "2026-12-22T01:15Z",
+"text": "Eli Raridon 49 Yd pass from Tommy DeVito (Andy Borregales Kick)",
+"scorer": "Eli Raridon",
+"team": "NE",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "9:49"
 }
 }
