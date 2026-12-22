@@ -188,9 +188,9 @@ def props_week(t):
             tot = (yd or 0) + (nd or 0)
             out.append({'name': m['name'], 'team': r['team'], 'opp': r['opp'], 'pos': pos, 'game': r['game'], 'time': r['time'], 'stat': PR.LABEL[m['series']],
                         'line': float(m['strike']), 'side': side, 'price': round(cost, 3), 'cost': round(min(0.99, cost + kfee(cost)), 3), 'winP': None if winP is None else round(winP, 3),
-                        'v': ('STRONG BET' if mside else 'BET') if v else ('LEAN' if mside == 'OVER' else 'PASS'), 'mv': 1 if mside else 0, 'money': round(tot) if yd is not None else None, 'overSh': round(yd / tot, 3) if tot else None,
+                        'v': ('STRONG BET' if mside else 'LEAN') if v else ('LEAN' if mside == 'OVER' else 'PASS'), 'dog': 1 if v else 0, 'mv': 1 if mside else 0, 'money': round(tot) if yd is not None else None, 'overSh': round(yd / tot, 3) if tot else None,
                         'actual': val, 'hit': None if val is None else int((val > float(m['strike'])) == (side == 'OVER')), 'hist': hist})
-    return sorted(out, key=lambda x: ({'STRONG BET': 0, 'BET': 1, 'LEAN': 2}.get(x['v'], 3), x['time'], x['name']))
+    return sorted(out, key=lambda x: ({'STRONG BET': 0, 'LEAN': 1}.get(x['v'], 2), x['time'], x['name']))
 props = {t: props_week(t) for t in weeks}
 props = {t: v for t, v in props.items() if v}
 
@@ -289,7 +289,7 @@ def props_page():
  <label>unit $ <input type="number" id="unit" min="1" step="1" style="width:64px"></label>
 </div>
 <div class="ctl">
- <div class="chips" id="fv"><button data-v="STRONG BET">STRONG BET</button><button data-v="BET">BET</button><button data-v="LEAN">LEAN</button><button data-v="PASS">PASS</button></div>
+ <div class="chips" id="fv"><button data-v="STRONG BET">STRONG BET</button><button data-v="LEAN">LEAN</button><button data-v="PASS">PASS</button></div>
  <label><input type="checkbox" id="fmoney"> 💰 money signal only</label>
  <label><input type="checkbox" id="fstart"> hide started</label>
  <label><input type="checkbox" id="fgraded"> hide graded</label>
@@ -309,8 +309,8 @@ const $ = s => document.querySelector(s); let week = PCUR;
 window.onNavSport = s => { if (s === 'mlb') { location.href = 'index.html#mlb'; return true; } return true; };
 window.onNavSlate = (sp, v) => { week = v; F.game = ''; render(); };
 const store = { get(k, d) { try { const v = localStorage.getItem(k); return v == null ? d : JSON.parse(v); } catch (e) { return d; } }, set(k, v) { try { localStorage.setItem(k, JSON.stringify(v)); } catch (e) {} } };
-const DEF = { game: '', stat: '', side: '', q: '', v: ['STRONG BET', 'BET', 'LEAN'], money: false, start: false, graded: false };
-let F = Object.assign({}, DEF, store.get('ftc_pb_f', {})); F.game = '';
+const DEF = { game: '', stat: '', side: '', q: '', v: ['STRONG BET', 'LEAN'], money: false, start: false, graded: false };
+let F = Object.assign({}, DEF, store.get('ftc_pb_f', {})); F.game = ''; F.v = F.v.filter(v => v !== 'BET'); if (!F.v.length) F.v = [...DEF.v];
 let S = store.get('ftc_pb_s', { k: 'v', d: 1 }); let unit = +store.get('ftc_unit', 10) || 10;
 const VR = { 'STRONG BET': 0, BET: 1, LEAN: 2, PASS: 3 };
 const when = t => new Date(t).toLocaleString([], { weekday: 'short', hour: 'numeric', minute: '2-digit' });
@@ -358,15 +358,15 @@ function render() {
     || `<tr><td colspan="${COLS.length}" class="tm" style="text-align:center;padding:16px">${all.length ? 'nothing matches these filters' : 'no Kalshi prop lines yet for this week: they post a few days before each game'}</td></tr>`;
   document.querySelectorAll('#pb td.gm').forEach(td => td.onclick = () => { F.game = F.game === td.dataset.g ? '' : td.dataset.g; save(); render(); });
   $('#fcnt').textContent = `showing ${list.length} of ${all.length}`;
-  // what's on screen: graded bets (anything but PASS) at 1 unit
-  const bets = list.filter(x => x.v !== 'PASS'), done = bets.filter(x => x.hit != null), units = done.reduce((a, x) => a + pl(x), 0), w = done.filter(x => x.hit).length;
+  // what's on screen: graded bets (STRONG BET only: plain underdog-rule props are a LEAN since Dec 22) at 1 unit
+  const bets = list.filter(x => x.v === 'STRONG BET'), done = bets.filter(x => x.hit != null), units = done.reduce((a, x) => a + pl(x), 0), w = done.filter(x => x.hit).length;
   $('#psum').innerHTML = `<b>Shown:</b> ${bets.length} bets` + (done.length ? ` · graded ${w}-${done.length - w} · <b class="${units >= 0 ? 'pos' : 'neg'}">${units >= 0 ? '+' : ''}${units.toFixed(2)}u = ${units >= 0 ? '+' : '−'}$${Math.abs(units * unit).toFixed(2)}</b> at $${unit} a unit` : '') + ` · ${bets.filter(x => x.hit == null).length} not graded yet`;
-  const cnt = v => all.filter(x => x.v === v).length, open = all.filter(x => x.v !== 'PASS' && x.hit == null && new Date(x.time).getTime() > Date.now()).length;
-  $('#pkpi').innerHTML = `<div>week<b>${week.split('wk')[1]}</b></div><div>STRONG BET<b>${cnt('STRONG BET')}</b></div><div>BET<b>${cnt('BET')}</b></div><div>LEAN<b>${cnt('LEAN')}</b></div><div>not kicked off<b>${open}</b></div>`;
+  const cnt = v => all.filter(x => x.v === v).length, open = all.filter(x => x.v === 'STRONG BET' && x.hit == null && new Date(x.time).getTime() > Date.now()).length;
+  $('#pkpi').innerHTML = `<div>week<b>${week.split('wk')[1]}</b></div><div>STRONG BET<b>${cnt('STRONG BET')}</b></div><div>LEAN<b>${cnt('LEAN')}</b></div><div>not kicked off<b>${open}</b></div>`;
   // scorecard: every week, by verdict
   const wks = Object.keys(PROPS).sort((a, b) => +a.split('wk')[1] - +b.split('wk')[1]);
-  const rows = [['STRONG BET (underdog + crowd money)', x => x.v === 'STRONG BET'], ['BET (underdog, no money signal)', x => x.v === 'BET'], ['all BETs', x => x.v === 'BET' || x.v === 'STRONG BET'],
-    ['LEAN (busy passing line, money on the over)', x => x.v === 'LEAN'], ['rushing money signal alone (no bet)', x => x.v === 'PASS' && x.mv], ['team not the underdog, no money signal (no bet)', x => x.v === 'PASS' && !x.mv]];
+  const rows = [['STRONG BET (underdog + crowd money)', x => x.v === 'STRONG BET'], ['LEAN: underdog rule, no money signal (a BET until Dec 22)', x => x.v === 'LEAN' && x.dog], ['every underdog-rule prop', x => x.dog],
+    ['LEAN: busy passing line, money on the over', x => x.v === 'LEAN' && !x.dog], ['rushing money signal alone (no bet)', x => x.v === 'PASS' && x.mv], ['team not the underdog, no money signal (no bet)', x => x.v === 'PASS' && !x.mv]];
   $('#pscore').innerHTML = '<div class="wrap"><table class="lt"><thead><tr><th>Verdict</th>' + wks.map(w => `<th class="num">Wk ${w.split('wk')[1]}</th>`).join('') + '<th class="num">All</th></tr></thead><tbody>' +
     rows.map(([n, k]) => `<tr><td class="nm">${n}</td>` + wks.map(w => `<td class="num">${rec(PROPS[w].filter(x => x.hit != null && k(x)))}</td>`).join('') + `<td class="num">${rec(wks.flatMap(w => PROPS[w]).filter(x => x.hit != null && k(x)))}</td></tr>`).join('') + '</tbody></table></div>';
 }
