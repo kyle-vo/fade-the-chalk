@@ -2467,5 +2467,16 @@
 "type": "Passing Touchdown",
 "q": 1,
 "clock": "4:14"
+},
+"401873141": {
+"week": "2026_wk16",
+"game": "GB @ CHI",
+"time": "2026-12-25T18:00Z",
+"text": "Rome Odunze 1 Yd pass from Caleb Williams (Cairo Santos Kick)",
+"scorer": "Rome Odunze",
+"team": "CHI",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "3:27"
 }
 }
