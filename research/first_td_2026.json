@@ -2456,5 +2456,16 @@
 "type": "Passing Touchdown",
 "q": 1,
 "clock": "9:49"
+},
+"401873140": {
+"week": "2026_wk16",
+"game": "HOU @ PHI",
+"time": "2026-12-25T01:15Z",
+"text": "Foster Moreau 16 Yd pass from C.J. Stroud (Ka'imi Fairbairn Kick)",
+"scorer": "Foster Moreau",
+"team": "HOU",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "4:14"
 }
 }
