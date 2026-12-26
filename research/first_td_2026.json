@@ -2478,5 +2478,16 @@
 "type": "Passing Touchdown",
 "q": 1,
 "clock": "3:27"
+},
+"401873142": {
+"week": "2026_wk16",
+"game": "BUF @ DEN",
+"time": "2026-12-25T21:30Z",
+"text": "Dalton Kincaid 5 Yd pass from Josh Allen (Tyler Bass Kick)",
+"scorer": "Dalton Kincaid",
+"team": "BUF",
+"type": "Passing Touchdown",
+"q": 2,
+"clock": "3:19"
 }
 }
