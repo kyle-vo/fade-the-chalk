@@ -1,50 +1,4 @@
-﻿  NFL SF@KC: $82,322 on KC / $379,933 on SF (16,304 trades)  (partial, game not started)
-  NFL JAX@DAL: $141,956 on DAL / $30,016 on JAX (3,635 trades)  (partial, game not started)
-  NFL NYG@DET: $28,578 on DET / $20,954 on NYG (2,513 trades)  (partial, game not started)
-taker tape attached to 495 locked games
-  NFL SF@KC: $6,550 on KC / $6,020 on SF (137 trades, $26,648 traded)  (partial, game not started)
-  NFL JAX@DAL: $6,063 on DAL / $11,653 on JAX (57 trades, $35,058 traded)  (partial, game not started)
-  NFL NYG@DET: $325 on DET / $282 on NYG (30 trades, $1,417 traded)  (partial, game not started)
-polymarket tape attached to 16 games
-  nba 2026-12-26: 8 games (0 final, 0 with a Kalshi spread)
-  nflprops 2026_wk16: 15/15 upcoming games priced, 4943 markets saved
-  nbaprops 2026-12-25: 0 games pulled now, 0 saved (0 tipping within 3h)
-  ev: 308 prices vs Pinnacle, 0 at +2% EV or better, 0 newly logged (18568 tracked)
-archive.html: 16 NFL weeks, 49 MLB days
-ml.html: 40 MLB days, 16 NFL weeks, 476 graded games
-lines.html: 28 MLB days, 14 NFL weeks, 295 games
-done 05:08
-=== 2026-12-25 08:05 ===
-  saved nfl_depth.json
-  depth charts: 32 teams
-  saved nfl_team_stats_prev.json
-done
-  NFL Christian McCaffrey    SF   RB p=0.578 fair -137 heat 84 share 0.297
-  NFL Derrick Henry          BAL  RB p=0.576 fair -136 heat 78 share 0.335
-  NFL Tony Pollard           TEN  RB p=0.576 fair -136 heat 45 share 0.308
-  NFL Javonte Williams       DAL  RB p=0.568 fair -132 heat 75 share 0.286
-  NFL touchdown props: skipped, 0 credits (outside the Wed-night / Sat-morning / Sun-night windows)
-  baseball_mlb/batter_home_runs: 0 players priced, 0 on Fliff, 0 Underdog-only (credits used this month: 0)
-key #6 used this run
-snapshot 10 saved for 2026-12-25
-  Kalshi NFL 2026-12-25: 70 players, $1,603,552 traded
-  Kalshi NFL 2026-12-26: 43 players, $792,056 traded
-  Kalshi NFL 2026-12-27: 192 players, $531,424 traded
-  Kalshi NFL 2026-12-28: 20 players, $21,964 traded
-  ML 2026_wk6: 14/14 graded
-  ML 2026_wk7: 14/14 graded
-  ML 2026_wk8: 14/14 graded
-  ML 2026_wk9: 15/15 graded
-NFL 2026_wk16: kept 13 frozen, refreshed 292, late 0
-NFL stats 2026_wk6: 14/14 games (0 new)
-NFL stats 2026_wk7: 14/14 games (0 new)
-NFL stats 2026_wk8: 14/14 games (0 new)
-NFL stats 2026_wk9: 15/15 games (0 new)
-nba.html: 64 days, showing 2026-12-25: 5 games
-ev.html: 1851 prices now, 23 at +2%+, 18591 tracked (17454 graded)
-book.html: 14 NFL weeks, 197 games
-firsttd.html: weeks 2026_wk1, 2026_wk2, 2026_wk3, 2026_wk4, 2026_wk5, 2026_wk6, 2026_wk7, 2026_wk8, 2026_wk9, 2026_wk10, 2026_wk11, 2026_wk12, 2026_wk13, 2026_wk14, 2026_wk15, 2026_wk16; studied 3565 first-TD and 2226 2+ markets, 223 games for team-first
-  NFL SF@KC: $83,013 on KC / $382,624 on SF (16,488 trades)  (partial, game not started)
+﻿  NFL SF@KC: $83,013 on KC / $382,624 on SF (16,488 trades)  (partial, game not started)
   NFL JAX@DAL: $142,356 on DAL / $30,469 on JAX (3,718 trades)  (partial, game not started)
   NFL NYG@DET: $28,967 on DET / $21,228 on NYG (2,563 trades)  (partial, game not started)
 taker tape attached to 495 locked games
@@ -242,4 +196,49 @@ polymarket tape attached to 16 games
   ev: 256 prices vs Pinnacle, 2 at +2% EV or better, 0 newly logged (18821 tracked)
 archive.html: 16 NFL weeks, 49 MLB days
 ml.html: 40 MLB days, 16 NFL weeks, 478 graded games
+lines.html: 28 MLB days, 14 NFL weeks, 295 games
+done 20:08
+=== 2026-12-25 23:05 ===
+  saved nfl_depth.json
+  depth charts: 32 teams
+  saved nfl_team_stats_prev.json
+done
+  NFL Derrick Henry          BAL  RB p=0.576 fair -136 heat 78 share 0.335
+  NFL Tony Pollard           TEN  RB p=0.576 fair -136 heat 45 share 0.308
+  NFL Javonte Williams       DAL  RB p=0.575 fair -135 heat 76 share 0.286
+  NFL Chuba Hubbard          CAR  RB p=0.554 fair -124 heat 41 share 0.312
+  NFL touchdown props: skipped, 0 credits (outside the Wed-night / Sat-morning / Sun-night windows)
+  baseball_mlb/batter_home_runs: 0 players priced, 0 on Fliff, 0 Underdog-only (credits used this month: 0)
+key #1 used this run
+snapshot 32 saved for 2026-12-25
+  Kalshi NFL 2026-12-26: 43 players, $1,003,897 traded
+  Kalshi NFL 2026-12-27: 200 players, $892,589 traded
+  Kalshi NFL 2026-12-28: 20 players, $43,741 traded
+  ML 2026_wk6: 14/14 graded
+  ML 2026_wk7: 14/14 graded
+  ML 2026_wk8: 14/14 graded
+  ML 2026_wk9: 15/15 graded
+NFL 2026_wk16: kept 70 frozen, refreshed 224, late 0
+NFL stats 2026_wk6: 14/14 games (0 new)
+NFL stats 2026_wk7: 14/14 games (0 new)
+NFL stats 2026_wk8: 14/14 games (0 new)
+NFL stats 2026_wk9: 15/15 games (0 new)
+nba.html: 64 days, showing 2026-12-26: 8 games
+ev.html: 268 prices now, 2 at +2%+, 18821 tracked (17712 graded)
+book.html: 14 NFL weeks, 197 games
+firsttd.html: weeks 2026_wk1, 2026_wk2, 2026_wk3, 2026_wk4, 2026_wk5, 2026_wk6, 2026_wk7, 2026_wk8, 2026_wk9, 2026_wk10, 2026_wk11, 2026_wk12, 2026_wk13, 2026_wk14, 2026_wk15, 2026_wk16; studied 3565 first-TD and 2226 2+ markets, 226 games for team-first
+  NFL SF@KC: $117,391 on KC / $475,509 on SF (21,075 trades)  (partial, game not started)
+  NFL JAX@DAL: $146,840 on DAL / $42,248 on JAX (4,508 trades)  (partial, game not started)
+  NFL NYG@DET: $35,549 on DET / $26,405 on NYG (3,144 trades)  (partial, game not started)
+taker tape attached to 495 locked games
+  NFL SF@KC: $11,310 on KC / $6,065 on SF (156 trades, $38,865 traded)  (partial, game not started)
+  NFL JAX@DAL: $6,064 on DAL / $11,705 on JAX (66 trades, $35,140 traded)  (partial, game not started)
+  NFL NYG@DET: $346 on DET / $454 on NYG (34 trades, $2,040 traded)  (partial, game not started)
+polymarket tape attached to 16 games
+  nba 2026-12-27: 12 games (0 final, 0 with a Kalshi spread)
+  nflprops 2026_wk16: 12/12 upcoming games priced, 5230 markets saved
+  nbaprops 2026-12-26: 0 games pulled now, 0 saved (0 tipping within 3h)
+  ev: 268 prices vs Pinnacle, 2 at +2% EV or better, 0 newly logged (18821 tracked)
+archive.html: 16 NFL weeks, 49 MLB days
+ml.html: 40 MLB days, 16 NFL weeks, 479 graded games
 lines.html: 28 MLB days, 14 NFL weeks, 295 games
