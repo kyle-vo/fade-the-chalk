@@ -2533,5 +2533,60 @@
 "type": "Passing Touchdown",
 "q": 1,
 "clock": "7:22"
+},
+"401873149": {
+"week": "2026_wk16",
+"game": "CLE @ BAL",
+"time": "2026-12-27T18:00Z",
+"text": "Justice Hill 24 Yd Rush (Tyler Loop Kick)",
+"scorer": "Justice Hill",
+"team": "BAL",
+"type": "Rushing Touchdown",
+"q": 1,
+"clock": "10:15"
+},
+"401873144": {
+"week": "2026_wk16",
+"game": "CAR @ PIT",
+"time": "2026-12-27T18:00Z",
+"text": "Chuba Hubbard 8 Yd Rush (Ryan Fitzgerald Kick)",
+"scorer": "Chuba Hubbard",
+"team": "CAR",
+"type": "Rushing Touchdown",
+"q": 2,
+"clock": "8:01"
+},
+"401873150": {
+"week": "2026_wk16",
+"game": "LAC @ MIA",
+"time": "2026-12-27T18:00Z",
+"text": "Ollie Gordon II 19 Yd Rush (Daniel Carlson Kick)",
+"scorer": "Ollie Gordon II",
+"team": "MIA",
+"type": "Rushing Touchdown",
+"q": 2,
+"clock": "10:27"
+},
+"401873148": {
+"week": "2026_wk16",
+"game": "ARI @ NO",
+"time": "2026-12-27T18:00Z",
+"text": "Audric Estime 3 Yd Rush (Charlie Smyth Kick)",
+"scorer": "Audric Estime",
+"team": "NO",
+"type": "Rushing Touchdown",
+"q": 1,
+"clock": "4:25"
+},
+"401873146": {
+"week": "2026_wk16",
+"game": "TB @ ATL",
+"time": "2026-12-27T18:00Z",
+"text": "Emeka Egbuka 4 Yd pass from Baker Mayfield (Chase McLaughlin Kick)",
+"scorer": "Emeka Egbuka",
+"team": "TB",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "7:18"
 }
 }
