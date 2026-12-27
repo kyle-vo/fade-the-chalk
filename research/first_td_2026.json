@@ -2511,5 +2511,16 @@
 "type": "Passing Touchdown",
 "q": 1,
 "clock": "11:40"
+},
+"401873147": {
+"week": "2026_wk16",
+"game": "WSH @ MIN",
+"time": "2026-12-27T01:00Z",
+"text": "Kirk Cousins 1 Yd Rush (Will Reichard Kick)",
+"scorer": "Kirk Cousins",
+"team": "MIN",
+"type": "Rushing Touchdown",
+"q": 1,
+"clock": "7:33"
 }
 }
