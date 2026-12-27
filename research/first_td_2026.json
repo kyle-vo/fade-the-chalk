@@ -2500,5 +2500,16 @@
 "type": "Rushing Touchdown",
 "q": 1,
 "clock": "8:02"
+},
+"401873145": {
+"week": "2026_wk16",
+"game": "CIN @ IND",
+"time": "2026-12-26T21:30Z",
+"text": "Mike Gesicki 11 Yd pass from Joe Burrow (Evan McPherson Kick)",
+"scorer": "Mike Gesicki",
+"team": "CIN",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "11:40"
 }
 }
