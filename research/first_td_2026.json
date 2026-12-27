@@ -2522,5 +2522,16 @@
 "type": "Rushing Touchdown",
 "q": 1,
 "clock": "7:33"
+},
+"401873151": {
+"week": "2026_wk16",
+"game": "NE @ NYJ",
+"time": "2026-12-27T18:00Z",
+"text": "Isaiah Williams 22 Yd pass from Geno Smith (Jason Sanders Kick)",
+"scorer": "Isaiah Williams",
+"team": "NYJ",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "7:22"
 }
 }
