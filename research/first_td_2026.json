@@ -2610,5 +2610,16 @@
 "type": "Passing Touchdown",
 "q": 3,
 "clock": "9:15"
+},
+"401873154": {
+"week": "2026_wk16",
+"game": "JAX @ DAL",
+"time": "2026-12-28T01:20Z",
+"text": "Bhayshul Tuten 18 Yd Rush (Cam Little Kick)",
+"scorer": "Bhayshul Tuten",
+"team": "JAX",
+"type": "Rushing Touchdown",
+"q": 1,
+"clock": "12:04"
 }
 }
