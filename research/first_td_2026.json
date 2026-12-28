@@ -2599,5 +2599,16 @@
 "type": "Rushing Touchdown",
 "q": 2,
 "clock": "11:36"
+},
+"401873153": {
+"week": "2026_wk16",
+"game": "SF @ KC",
+"time": "2026-12-27T21:25Z",
+"text": "Rashee Rice 4 Yd pass from Patrick Mahomes (Justin Tucker Kick)",
+"scorer": "Rashee Rice",
+"team": "KC",
+"type": "Passing Touchdown",
+"q": 3,
+"clock": "9:15"
 }
 }
