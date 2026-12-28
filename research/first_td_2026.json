@@ -2588,5 +2588,16 @@
 "type": "Passing Touchdown",
 "q": 1,
 "clock": "7:18"
+},
+"401873152": {
+"week": "2026_wk16",
+"game": "TEN @ LV",
+"time": "2026-12-27T21:05Z",
+"text": "Ashton Jeanty 7 Yd Rush (Matt Gay Kick)",
+"scorer": "Ashton Jeanty",
+"team": "LV",
+"type": "Rushing Touchdown",
+"q": 2,
+"clock": "11:36"
 }
 }
