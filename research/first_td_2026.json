@@ -2621,5 +2621,16 @@
 "type": "Rushing Touchdown",
 "q": 1,
 "clock": "12:04"
+},
+"401873155": {
+"week": "2026_wk16",
+"game": "NYG @ DET",
+"time": "2026-12-29T01:15Z",
+"text": "Jahmyr Gibbs 4 Yd pass from Jared Goff (Jake Bates Kick)",
+"scorer": "Jahmyr Gibbs",
+"team": "DET",
+"type": "Passing Touchdown",
+"q": 2,
+"clock": "11:19"
 }
 }
