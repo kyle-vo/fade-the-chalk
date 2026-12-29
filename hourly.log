@@ -1,43 +1,4 @@
-﻿  polymarket v2: keys ['data', 'pagination'] trade keys ['proxy_wallet', 'side', 'token_id', 'condition_id', 'size', 'price', 'timestamp', 'title', 'slug', 'icon'] pagination {'limit': 500, 'offset': 0, 'has_more': False, 'next_cursor': None}
-  NFL NYG@DET: $23,399 on DET / $2,500 on NYG (219 trades, $40,752 traded)  (partial, game not started)
-polymarket tape attached to 14 games
-  nba 2026-12-29: 9 games (0 final, 0 with a Kalshi spread)
-  nflprops 2026_wk16: 1/1 upcoming games priced, 5699 markets saved
-  nbaprops 2026-12-28: 0 games pulled now, 0 saved (0 tipping within 3h)
-  ev: 40 prices vs Pinnacle, 0 at +2% EV or better, 0 newly logged (19779 tracked)
-archive.html: 16 NFL weeks, 49 MLB days
-ml.html: 40 MLB days, 16 NFL weeks, 490 graded games
-lines.html: 28 MLB days, 14 NFL weeks, 295 games
-Auto-merging backtest/lines_2026_wk16.json
-Auto-merging backtest/ml_2026_wk16.json
-Auto-merging backtest/nba_2026-12-28.json
-Auto-merging backtest/nba_2026-12-29.json
-Auto-merging backtest/nba_pinnacle_cache.json
-Auto-merging backtest/nflprops_2026_wk16.json
-Auto-merging backtest/poly/NFL_401873155.json
-Auto-merging backtest/taker/NFL_401873155.json
-Auto-merging docs/archive.html
-Auto-merging docs/book.html
-Auto-merging docs/days/2026-09-03.html
-Auto-merging docs/days/2026-09-04.html
-Auto-merging docs/days/2026-09-05.html
-Auto-merging docs/days/2026-09-06.html
-Auto-merging docs/days/2026-09-07.html
-Auto-merging docs/days/2026-09-08.html
-Auto-merging docs/days/2026-09-09.html
-Auto-merging docs/days/2026-09-10.html
-Auto-merging docs/days/2026-09-11.html
-Auto-merging docs/days/2026-09-12.html
-Auto-merging docs/days/2026-09-13.html
-Auto-merging docs/days/2026-09-14.html
-Auto-merging docs/days/2026-09-15.html
-Auto-merging docs/days/2026-09-16.html
-Auto-merging docs/days/2026-09-17.html
-Auto-merging docs/days/2026-09-18.html
-Auto-merging docs/days/2026-09-19.html
-Auto-merging docs/days/2026-09-20.html
-Auto-merging docs/days/2026-09-21.html
-Auto-merging docs/days/2026-09-22.html
+﻿Auto-merging docs/days/2026-09-22.html
 Auto-merging docs/days/2026-09-23.html
 Auto-merging docs/days/2026-09-24.html
 Auto-merging docs/days/2026-09-25.html
@@ -236,3 +197,47 @@ polymarket tape attached to 12 games
 archive.html: 16 NFL weeks, 49 MLB days
 ml.html: 40 MLB days, 16 NFL weeks, 490 graded games
 lines.html: 28 MLB days, 14 NFL weeks, 295 games
+done 20:05
+=== 2026-12-28 23:05 ===
+  saved nfl_depth.json
+  depth charts: 32 teams
+  saved nfl_team_stats_prev.json
+done
+  NFL Jahmyr Gibbs           DET  RB p=0.591 fair -144 heat 83 share 0.33
+  NFL D'Andre Swift          CHI  RB p=0.578 fair -137 heat 63 share 0.268
+  NFL Jonathan Taylor        IND  RB p=0.570 fair -132 heat 78 share 0.407
+  NFL Derrick Henry          BAL  RB p=0.555 fair -125 heat 76 share 0.328
+  NFL touchdown props: skipped, 0 credits (outside the Wed-night / Sat-morning / Sun-night windows)
+  baseball_mlb/batter_home_runs: 0 players priced, 0 on Fliff, 0 Underdog-only (credits used this month: 0)
+key #5 used this run
+snapshot 22 saved for 2026-12-28
+  Kalshi NFL 2026-12-31: 21 players, $33,815 traded
+  Kalshi NFL 2027-01-02: 44 players, $1,715 traded
+  ML 2026_wk6: 14/14 graded
+  ML 2026_wk7: 14/14 graded
+  ML 2026_wk8: 14/14 graded
+  ML 2026_wk9: 15/15 graded
+NFL 2026_wk17: kept 0 frozen, refreshed 289, late 0
+NFL stats 2026_wk6: 14/14 games (0 new)
+NFL stats 2026_wk7: 14/14 games (0 new)
+NFL stats 2026_wk8: 14/14 games (0 new)
+NFL stats 2026_wk9: 15/15 games (0 new)
+nba.html: 67 days, showing 2026-12-29: 9 games
+ev.html: 316 prices now, 6 at +2%+, 19933 tracked (18736 graded)
+book.html: 15 NFL weeks, 211 games
+firsttd.html: weeks 2026_wk1, 2026_wk2, 2026_wk3, 2026_wk4, 2026_wk5, 2026_wk6, 2026_wk7, 2026_wk8, 2026_wk9, 2026_wk10, 2026_wk11, 2026_wk12, 2026_wk13, 2026_wk14, 2026_wk15, 2026_wk16, 2026_wk17; studied 3565 first-TD and 2226 2+ markets, 238 games for team-first
+  NFL PHI@SF: $94,909 on SF / $17,034 on PHI (3,299 trades)  (partial, game not started)
+  NFL DEN@NE: $10,404 on NE / $14,655 on DEN (1,217 trades)  (partial, game not started)
+  NFL HOU@GB: $6,285 on GB / $2,098 on HOU (536 trades)  (partial, game not started)
+taker tape attached to 511 locked games
+  NFL PHI@SF: $114 on SF / $50 on PHI (22 trades, $681 traded)  (partial, game not started)
+  NFL DEN@NE: $254 on NE / $159 on DEN (14 trades, $881 traded)  (partial, game not started)
+  NFL HOU@GB: $65 on GB / $0 on HOU (2 trades, $99 traded)  (partial, game not started)
+polymarket tape attached to 28 games
+  nflprops 2026_wk17: 1/1 upcoming games priced, 270 markets saved
+  nbaprops 2026-12-29: 0 games pulled now, 0 saved (0 tipping within 3h)
+  nbabox 2026-12-28: 1 games added
+  ev: 316 prices vs Pinnacle, 6 at +2% EV or better, 1 newly logged (19934 tracked)
+archive.html: 17 NFL weeks, 49 MLB days
+ml.html: 40 MLB days, 17 NFL weeks, 491 graded games
+lines.html: 28 MLB days, 15 NFL weeks, 309 games
