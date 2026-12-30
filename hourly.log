@@ -1,49 +1,4 @@
 ﻿nba.html: 68 days, showing 2026-12-29: 9 games
-ev.html: 316 prices now, 8 at +2%+, 19943 tracked (18782 graded)
-book.html: 15 NFL weeks, 211 games
-firsttd.html: weeks 2026_wk1, 2026_wk2, 2026_wk3, 2026_wk4, 2026_wk5, 2026_wk6, 2026_wk7, 2026_wk8, 2026_wk9, 2026_wk10, 2026_wk11, 2026_wk12, 2026_wk13, 2026_wk14, 2026_wk15, 2026_wk16, 2026_wk17; studied 3565 first-TD and 2226 2+ markets, 238 games for team-first
-  NFL PHI@SF: $281,151 on SF / $19,390 on PHI (3,701 trades)  (partial, game not started)
-  NFL DEN@NE: $11,007 on NE / $15,797 on DEN (1,343 trades)  (partial, game not started)
-  NFL HOU@GB: $6,959 on GB / $2,193 on HOU (591 trades)  (partial, game not started)
-taker tape attached to 511 locked games
-  NFL PHI@SF: $120 on SF / $370 on PHI (28 trades, $4,687 traded)  (partial, game not started)
-  NFL DEN@NE: $254 on NE / $166 on DEN (15 trades, $893 traded)  (partial, game not started)
-  NFL HOU@GB: $78 on GB / $7 on HOU (4 trades, $138 traded)  (partial, game not started)
-polymarket tape attached to 28 games
-  nba 2026-12-30: 6 games (0 final, 0 with a Kalshi spread)
-  nflprops 2026_wk17: 1/1 upcoming games priced, 270 markets saved
-  nbaprops 2026-12-29: 0 games pulled now, 0 saved (0 tipping within 3h)
-  ev: 316 prices vs Pinnacle, 11 at +2% EV or better, 2 newly logged (19945 tracked)
-archive.html: 17 NFL weeks, 49 MLB days
-ml.html: 40 MLB days, 17 NFL weeks, 491 graded games
-lines.html: 28 MLB days, 15 NFL weeks, 309 games
-done 08:06
-=== 2026-12-29 11:05 ===
-  saved nfl_depth.json
-  depth charts: 32 teams
-  saved nfl_team_stats_prev.json
-done
-  NFL Jahmyr Gibbs           DET  RB p=0.575 fair -135 heat 81 share 0.33
-  NFL Jonathan Taylor        IND  RB p=0.570 fair -132 heat 78 share 0.407
-  NFL D'Andre Swift          CHI  RB p=0.564 fair -130 heat 61 share 0.268
-  NFL Derrick Henry          BAL  RB p=0.555 fair -125 heat 76 share 0.328
-  NFL touchdown props: skipped, 0 credits (outside the Wed-night / Sat-morning / Sun-night windows)
-  baseball_mlb/batter_home_runs: 0 players priced, 0 on Fliff, 0 Underdog-only (credits used this month: 0)
-key #9 used this run
-snapshot 12 saved for 2026-12-29
-  Kalshi NFL 2026-12-31: 21 players, $77,209 traded
-  Kalshi NFL 2027-01-02: 44 players, $15,315 traded
-  Kalshi NFL 2027-01-03: 70 players, $0 traded
-  ML 2026_wk6: 14/14 graded
-  ML 2026_wk7: 14/14 graded
-  ML 2026_wk8: 14/14 graded
-  ML 2026_wk9: 15/15 graded
-NFL 2026_wk17: kept 0 frozen, refreshed 306, late 0
-NFL stats 2026_wk6: 14/14 games (0 new)
-NFL stats 2026_wk7: 14/14 games (0 new)
-NFL stats 2026_wk8: 14/14 games (0 new)
-NFL stats 2026_wk9: 15/15 games (0 new)
-nba.html: 68 days, showing 2026-12-29: 9 games
 ev.html: 356 prices now, 8 at +2%+, 19949 tracked (18782 graded)
 book.html: 15 NFL weeks, 213 games
 firsttd.html: weeks 2026_wk1, 2026_wk2, 2026_wk3, 2026_wk4, 2026_wk5, 2026_wk6, 2026_wk7, 2026_wk8, 2026_wk9, 2026_wk10, 2026_wk11, 2026_wk12, 2026_wk13, 2026_wk14, 2026_wk15, 2026_wk16, 2026_wk17; studied 3565 first-TD and 2226 2+ markets, 238 games for team-first
@@ -239,6 +194,51 @@ polymarket tape attached to 26 games
   nbaprops 2026-12-30: 0 games pulled now, 0 saved (0 tipping within 3h)
   nbabox 2026-12-29: 1 games added
   ev: 288 prices vs Pinnacle, 3 at +2% EV or better, 0 newly logged (20376 tracked)
+archive.html: 17 NFL weeks, 49 MLB days
+ml.html: 40 MLB days, 17 NFL weeks, 491 graded games
+lines.html: 28 MLB days, 15 NFL weeks, 311 games
+done 23:06
+=== 2026-12-30 02:05 ===
+  saved nfl_depth.json
+  depth charts: 32 teams
+  saved nfl_team_stats_prev.json
+done
+  NFL D'Andre Swift          CHI  RB p=0.571 fair -133 heat 62 share 0.268
+  NFL Jonathan Taylor        IND  RB p=0.570 fair -132 heat 78 share 0.407
+  NFL Jahmyr Gibbs           DET  RB p=0.567 fair -131 heat 80 share 0.33
+  NFL Kenneth Walker III     KC   RB p=0.549 fair -122 heat 46 share 0.271
+  NFL touchdown props: skipped, 0 credits (outside the Wed-night / Sat-morning / Sun-night windows)
+  baseball_mlb/batter_home_runs: 0 players priced, 0 on Fliff, 0 Underdog-only (credits used this month: 0)
+key #4 used this run
+snapshot 2 saved for 2026-12-30
+  Kalshi NFL 2026-12-31: 24 players, $88,246 traded
+  Kalshi NFL 2027-01-02: 44 players, $50,067 traded
+  Kalshi NFL 2027-01-03: 213 players, $9,853 traded
+  ML 2026_wk6: 14/14 graded
+  ML 2026_wk7: 14/14 graded
+  ML 2026_wk8: 14/14 graded
+  ML 2026_wk9: 15/15 graded
+NFL 2026_wk17: kept 0 frozen, refreshed 306, late 0
+NFL stats 2026_wk6: 14/14 games (0 new)
+NFL stats 2026_wk7: 14/14 games (0 new)
+NFL stats 2026_wk8: 14/14 games (0 new)
+NFL stats 2026_wk9: 15/15 games (0 new)
+nba.html: 69 days, showing 2026-12-30: 6 games
+ev.html: 304 prices now, 2 at +2%+, 20376 tracked (19200 graded)
+book.html: 15 NFL weeks, 213 games
+firsttd.html: weeks 2026_wk1, 2026_wk2, 2026_wk3, 2026_wk4, 2026_wk5, 2026_wk6, 2026_wk7, 2026_wk8, 2026_wk9, 2026_wk10, 2026_wk11, 2026_wk12, 2026_wk13, 2026_wk14, 2026_wk15, 2026_wk16, 2026_wk17; studied 3565 first-TD and 2226 2+ markets, 238 games for team-first
+  NFL PHI@SF: $297,063 on SF / $26,761 on PHI (5,209 trades)  (partial, game not started)
+  NFL DEN@NE: $13,450 on NE / $19,362 on DEN (1,724 trades)  (partial, game not started)
+  NFL HOU@GB: $8,502 on GB / $2,699 on HOU (792 trades)  (partial, game not started)
+taker tape attached to 511 locked games
+  NFL PHI@SF: $121 on SF / $374 on PHI (30 trades, $4,735 traded)  (partial, game not started)
+  NFL DEN@NE: $317 on NE / $178 on DEN (19 trades, $1,065 traded)  (partial, game not started)
+  NFL HOU@GB: $79 on GB / $164 on HOU (6 trades, $562 traded)  (partial, game not started)
+polymarket tape attached to 26 games
+  nba 2026-12-31: 9 games (0 final, 0 with a Kalshi spread)
+  nflprops 2026_wk17: 3/3 upcoming games priced, 801 markets saved
+  nbaprops 2026-12-30: 0 games pulled now, 0 saved (0 tipping within 3h)
+  ev: 304 prices vs Pinnacle, 2 at +2% EV or better, 0 newly logged (20376 tracked)
 archive.html: 17 NFL weeks, 49 MLB days
 ml.html: 40 MLB days, 17 NFL weeks, 491 graded games
 lines.html: 28 MLB days, 15 NFL weeks, 311 games
