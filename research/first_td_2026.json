@@ -2632,5 +2632,16 @@
 "type": "Passing Touchdown",
 "q": 2,
 "clock": "11:19"
+},
+"401873156": {
+"week": "2026_wk17",
+"game": "BAL @ CIN",
+"time": "2027-01-01T01:15Z",
+"text": "Ja'Marr Chase 13 Yd pass from Joe Burrow (Evan McPherson Kick)",
+"scorer": "Ja'Marr Chase",
+"team": "CIN",
+"type": "Passing Touchdown",
+"q": 1,
+"clock": "6:33"
 }
 }
