@@ -1,51 +1,4 @@
-﻿Auto-merging docs/nfl/2026_wk15.html
-Auto-merging docs/nfl/2026_wk16.html
-Auto-merging docs/nfl/2026_wk17.html
-Auto-merging docs/nfl/2026_wk2.html
-Auto-merging docs/nfl/2026_wk3.html
-Auto-merging docs/nfl/2026_wk4.html
-Auto-merging docs/nfl/2026_wk5.html
-Auto-merging docs/nfl/2026_wk6.html
-Auto-merging docs/nfl/2026_wk7.html
-Auto-merging docs/nfl/2026_wk8.html
-Auto-merging docs/nfl/2026_wk9.html
-Auto-merging docs/props.html
-Auto-merging docs/track.html
-done 20:07
-=== 2026-12-31 23:05 ===
-  saved nfl_depth.json
-  depth charts: 32 teams
-  saved nfl_team_stats_prev.json
-done
-  NFL Derrick Henry          BAL  RB p=0.563 fair -129 heat 77 share 0.328
-  NFL Jahmyr Gibbs           DET  RB p=0.562 fair -128 heat 79 share 0.33
-  NFL Jonathan Taylor        IND  RB p=0.559 fair -127 heat 78 share 0.407
-  NFL Bijan Robinson         ATL  RB p=0.553 fair -124 heat 53 share 0.326
-  NFL touchdown props: skipped, 0 credits (outside the Wed-night / Sat-morning / Sun-night windows)
-  baseball_mlb/batter_home_runs: 0 players priced, 0 on Fliff, 0 Underdog-only (credits used this month: 0)
-key #9 used this run
-snapshot 29 saved for 2026-12-31
-  Kalshi NFL 2027-01-02: 45 players, $174,001 traded
-  Kalshi NFL 2027-01-03: 241 players, $1,036,261 traded
-  Kalshi NFL 2027-01-04: 19 players, $70,589 traded
-  ML 2026_wk6: 14/14 graded
-  ML 2026_wk7: 14/14 graded
-  ML 2026_wk8: 14/14 graded
-  ML 2026_wk9: 15/15 graded
-NFL 2026_wk17: kept 20 frozen, refreshed 282, late 0
-NFL stats 2026_wk6: 14/14 games (0 new)
-NFL stats 2026_wk7: 14/14 games (0 new)
-NFL stats 2026_wk8: 14/14 games (0 new)
-NFL stats 2026_wk9: 15/15 games (0 new)
-nba.html: 70 days, showing 2027-01-01: 6 games
-ev.html: 306 prices now, 4 at +2%+, 21138 tracked (19871 graded)
-book.html: 15 NFL weeks, 213 games
-firsttd.html: weeks 2026_wk1, 2026_wk2, 2026_wk3, 2026_wk4, 2026_wk5, 2026_wk6, 2026_wk7, 2026_wk8, 2026_wk9, 2026_wk10, 2026_wk11, 2026_wk12, 2026_wk13, 2026_wk14, 2026_wk15, 2026_wk16, 2026_wk17; studied 3565 first-TD and 2226 2+ markets, 239 games for team-first
-  NFL PHI@SF: $330,114 on SF / $51,882 on PHI (8,059 trades)  (partial, game not started)
-  NFL DEN@NE: $22,276 on NE / $34,130 on DEN (3,123 trades)  (partial, game not started)
-  NFL HOU@GB: $28,047 on GB / $4,970 on HOU (1,436 trades)  (partial, game not started)
-taker tape attached to 511 locked games
-  NFL PHI@SF: $1,434 on SF / $558 on PHI (54 trades, $8,445 traded)  (partial, game not started)
+﻿  NFL PHI@SF: $1,434 on SF / $558 on PHI (54 trades, $8,445 traded)  (partial, game not started)
   NFL DEN@NE: $865 on NE / $428 on DEN (32 trades, $2,829 traded)  (partial, game not started)
   NFL HOU@GB: $212 on GB / $921 on HOU (14 trades, $2,818 traded)  (partial, game not started)
 polymarket tape attached to 16 games
@@ -241,6 +194,53 @@ polymarket tape attached to 16 games
   nflprops 2026_wk17: 15/15 upcoming games priced, 4957 markets saved
   nbaprops 2027-01-01: 0 games pulled now, 0 saved (0 tipping within 3h)
   ev: 324 prices vs Pinnacle, 3 at +2% EV or better, 0 newly logged (21140 tracked)
+archive.html: 17 NFL weeks, 49 MLB days
+ml.html: 40 MLB days, 17 NFL weeks, 492 graded games
+lines.html: 28 MLB days, 15 NFL weeks, 311 games
+done 11:09
+=== 2027-01-01 15:27 ===
+  saved nfl_depth.json
+  depth charts: 32 teams
+  saved nfl_team_stats_prev.json
+done
+  File "C:\Users\Kyle\OneDrive\Desktop\FadeTheChalk\model.py", line 71, in mlb
+    lg_hr = sum(h['stat']['homeRuns'] for h in hit); lg_pa = sum(h['stat']['plateAppearances'] for h in hit); LG = 
+lg_hr / lg_pa   # league HR/PA
+                                                                                                                   
+~~~~~~^~~~~~~
+ZeroDivisionError: division by zero
+  NFL touchdown props: skipped, 0 credits (outside the Wed-night / Sat-morning / Sun-night windows)
+  baseball_mlb/batter_home_runs: 0 players priced, 0 on Fliff, 0 Underdog-only (credits used this month: 0)
+key #4 used this run
+snapshot 5 saved for 2027-01-01
+  Kalshi NFL 2027-01-02: 46 players, $311,496 traded
+  Kalshi NFL 2027-01-03: 245 players, $1,264,670 traded
+  Kalshi NFL 2027-01-04: 19 players, $204,480 traded
+  ML 2026_wk6: 14/14 graded
+  ML 2026_wk7: 14/14 graded
+  ML 2026_wk8: 14/14 graded
+  ML 2026_wk9: 15/15 graded
+NFL 2026_wk17: kept 20 frozen, refreshed 282, late 0
+NFL stats 2026_wk6: 14/14 games (0 new)
+NFL stats 2026_wk7: 14/14 games (0 new)
+NFL stats 2026_wk8: 14/14 games (0 new)
+NFL stats 2026_wk9: 15/15 games (0 new)
+nba.html: 71 days, showing 2027-01-01: 6 games
+ev.html: 324 prices now, 3 at +2%+, 21140 tracked (19871 graded)
+book.html: 15 NFL weeks, 213 games
+firsttd.html: weeks 2026_wk1, 2026_wk2, 2026_wk3, 2026_wk4, 2026_wk5, 2026_wk6, 2026_wk7, 2026_wk8, 2026_wk9, 2026_wk10, 2026_wk11, 2026_wk12, 2026_wk13, 2026_wk14, 2026_wk15, 2026_wk16, 2026_wk17; studied 3565 first-TD and 2226 2+ markets, 239 games for team-first
+  NFL PHI@SF: $374,375 on SF / $81,979 on PHI (10,464 trades)  (partial, game not started)
+  NFL DEN@NE: $27,914 on NE / $48,318 on DEN (3,788 trades)  (partial, game not started)
+  NFL HOU@GB: $31,153 on GB / $5,860 on HOU (1,736 trades)  (partial, game not started)
+taker tape attached to 511 locked games
+  NFL PHI@SF: $2,157 on SF / $2,138 on PHI (111 trades, $27,486 traded)  (partial, game not started)
+  NFL DEN@NE: $940 on NE / $539 on DEN (43 trades, $3,194 traded)  (partial, game not started)
+  NFL HOU@GB: $212 on GB / $939 on HOU (18 trades, $2,867 traded)  (partial, game not started)
+polymarket tape attached to 16 games
+  nba 2027-01-02: 10 games (0 final, 1 with a Kalshi spread)
+  nflprops 2026_wk17: 15/15 upcoming games priced, 5216 markets saved
+  nbaprops 2027-01-01: 4 games pulled now, 4 saved (4 tipping within 3h)
+  ev: 6357 prices vs Pinnacle, 153 at +2% EV or better, 149 newly logged (21289 tracked)
 archive.html: 17 NFL weeks, 49 MLB days
 ml.html: 40 MLB days, 17 NFL weeks, 492 graded games
 lines.html: 28 MLB days, 15 NFL weeks, 311 games
